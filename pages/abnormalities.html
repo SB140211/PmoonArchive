@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Abnormalities &amp; enemies · Project Moon Archive</title>
+  <meta name="description" content="How Abnormalities are classified and contained, documented examples with verified codes and risk levels, and the Ordeals that cannot be contained.">
+  <meta name="theme-color" content="#0a0a0f">
+  <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="utility-bar">
+      <div class="shell utility-bar__inner">
+        <p><span class="dot" aria-hidden="true"></span> A community encyclopedia for Project Moon&rsquo;s City</p>
+        <div class="utility-bar__links">
+          <a href="../pages/lore.html#chronology">Reading order</a>
+          <a href="../pages/search.html">Search</a>
+          <a href="../pages/games.html">3 games indexed</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="header-main">
+      <div class="shell header-main__inner">
+        <a class="brand" href="../index.html" aria-label="Project Moon Archive — home">
+          <img class="brand__sigil" src="../assets/icons/logo.svg" alt="" width="64" height="64" decoding="async">
+          <span class="brand__text">
+            <span class="brand__name">Project Moon <em>Archive</em></span>
+            <span class="brand__tag">The City &middot; Encyclopedia</span>
+          </span>
+        </a>
+
+        <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+          <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="../pages/characters.html">Characters</a></li>
+            <li><a href="../pages/mechanics.html">Mechanics</a></li>
+            <li><a href="../pages/lore.html">Lore</a></li>
+            <li><a href="../pages/abnormalities.html" aria-current="page">Abnormalities</a></li>
+            <li><a href="../pages/organizations.html">Organizations</a></li>
+            <li><a href="../pages/games.html">Games</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-tools">
+          <form class="search" role="search" data-search-href="../pages/search.html" data-characters-href="../pages/characters.html" onsubmit="return false;">
+            <label class="sr-only" for="global-search">Search the archive</label>
+            <div class="search__field">
+              <svg class="search__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4.4-4.4"/></svg>
+              <input id="global-search" type="search" name="q" placeholder="Search the City&hellip;"
+                     autocomplete="off" spellcheck="false"
+                     aria-autocomplete="list" aria-expanded="false" aria-controls="search-panel">
+              <kbd class="search__kbd" aria-hidden="true">/</kbd>
+            </div>
+            <div class="search__panel" id="search-panel" role="listbox" aria-label="Search results"></div>
+          </form>
+
+          <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation">
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="shell wiki-layout--wide">
+    <aside class="sidebar" aria-label="Site navigation">
+      <div class="sidebar__head">
+        <h2 class="sidebar__title">Archive index</h2>
+        <button class="sidebar__collapse" type="button" aria-expanded="true"
+                aria-controls="sidebar-body" title="Hide the navigation sidebar">
+          <span class="sidebar__collapse-label">Hide</span>
+          <svg class="sidebar__collapse-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+               stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M15 6l-6 6 6 6"/>
+          </svg>
+        </button>
+        <button class="sidebar__toggle" type="button" aria-expanded="false" aria-controls="sidebar-body">
+          Browse <span class="chev" aria-hidden="true"></span>
+        </button>
+      </div>
+      <div class="sidebar__body" id="sidebar-body">
+        <div class="side-group">
+          <button class="side-group__label" type="button" aria-expanded="true" aria-controls="side-explore">
+            Explore
+            <span class="side-group__chevron" aria-hidden="true"></span>
+          </button>
+          <div class="side-group__panel" id="side-explore">
+            <div>
+              <ul>
+              <li><a class="side-link" href="../index.html">Home</a></li>
+              <li><a class="side-link" href="../pages/games.html">Games overview</a></li>
+              <li><a class="side-link" href="../pages/search.html">Search the archive</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="side-group">
+          <button class="side-group__label" type="button" aria-expanded="true" aria-controls="side-characters">
+            Characters
+            <span class="side-group__chevron" aria-hidden="true"></span>
+          </button>
+          <div class="side-group__panel" id="side-characters">
+            <div>
+              <ul>
+              <li><a class="side-link" href="../pages/characters.html">Character index</a></li>
+              <li><a class="side-link" href="../pages/characters.html#sinners">The Sinners</a></li>
+              <li><a class="side-link" href="../pages/characters.html#sephirot">The Sephirah</a></li>
+              <li><a class="side-link" href="../pages/characters.html#patrons">Patron Librarians</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="side-group">
+          <button class="side-group__label" type="button" aria-expanded="false" aria-controls="side-game-mechanics">
+            Game mechanics
+            <span class="side-group__chevron" aria-hidden="true"></span>
+          </button>
+          <div class="side-group__panel" id="side-game-mechanics" hidden>
+            <div>
+              <ul>
+              <li><a class="side-link" href="../pages/mechanics.html">Mechanics overview</a></li>
+              <li><a class="side-link" href="../pages/mechanics.html#enkephalin">Enkephalin &amp; PE-Boxes</a></li>
+              <li><a class="side-link" href="../pages/mechanics.html#work">Work types</a></li>
+              <li><a class="side-link" href="../pages/mechanics.html#risk">Risk levels</a></li>
+              <li><a class="side-link" href="../pages/mechanics.html#ordeals">Ordeals</a></li>
+              <li><a class="side-link" href="../pages/mechanics.html#receptions">Receptions &amp; combat pages</a></li>
+              <li><a class="side-link" href="../pages/mechanics.html#clashes">Clashes &amp; coins</a></li>
+              <li><a class="side-link" href="../pages/mechanics.html#ego">E.G.O</a></li>
+              <li><a class="side-link" href="../pages/mechanics.html#identities">Identities &amp; extraction</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="side-group">
+          <button class="side-group__label" type="button" aria-expanded="false" aria-controls="side-story-and-lore">
+            Story &amp; lore
+            <span class="side-group__chevron" aria-hidden="true"></span>
+          </button>
+          <div class="side-group__panel" id="side-story-and-lore" hidden>
+            <div>
+              <ul>
+              <li><a class="side-link" href="../pages/lore.html">Lore overview</a></li>
+              <li><a class="side-link" href="../pages/lore.html#city">The City</a></li>
+              <li><a class="side-link" href="../pages/lore.html#seed">The Seed of Light</a></li>
+              <li><a class="side-link" href="../pages/lore.html#distortion">The Distortion phenomenon</a></li>
+              <li><a class="side-link" href="../pages/lore.html#boughs">Golden Boughs</a></li>
+              <li><a class="side-link" href="../pages/lore.html#chronology">Chronology</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="side-group">
+          <button class="side-group__label" type="button" aria-expanded="false" aria-controls="side-abnormalities-and-enemies">
+            Abnormalities &amp; enemies
+            <span class="side-group__chevron" aria-hidden="true"></span>
+          </button>
+          <div class="side-group__panel" id="side-abnormalities-and-enemies" hidden>
+            <div>
+              <ul>
+              <li><a class="side-link is-active" href="../pages/abnormalities.html">Bestiary overview</a></li>
+              <li><a class="side-link" href="../pages/abnormalities.html#classification">Classification</a></li>
+              <li><a class="side-link" href="../pages/abnormalities.html#entries">Notable Abnormalities</a></li>
+              <li><a class="side-link" href="../pages/abnormalities.html#ordeal-classes">Ordeal classes</a></li>
+              <li><a class="side-link" href="../pages/abnormalities.html#distortions">Distortions</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="side-group">
+          <button class="side-group__label" type="button" aria-expanded="false" aria-controls="side-organizations-and-factions">
+            Organizations &amp; factions
+            <span class="side-group__chevron" aria-hidden="true"></span>
+          </button>
+          <div class="side-group__panel" id="side-organizations-and-factions" hidden>
+            <div>
+              <ul>
+              <li><a class="side-link" href="../pages/organizations.html">Factions overview</a></li>
+              <li><a class="side-link" href="../pages/organizations.html#head">The Head</a></li>
+              <li><a class="side-link" href="../pages/organizations.html#wings">The Wings</a></li>
+              <li><a class="side-link" href="../pages/organizations.html#fixers">Fixers</a></li>
+              <li><a class="side-link" href="../pages/organizations.html#associations">Associations</a></li>
+              <li><a class="side-link" href="../pages/organizations.html#fingers">The Five Fingers</a></li>
+              <li><a class="side-link" href="../pages/organizations.html#limbus">Limbus Company</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="sidebar__card">
+          <h3>Accuracy notice</h3>
+          <p>Factual claims on this wiki cite the official game listings, the games themselves, or a labelled community wiki. Unverified details are marked or omitted.</p>
+          <a class="link-arrow" href="../pages/search.html">Search the archive &rarr;</a>
+        </div>
+      </div>
+    </aside>
+
+    <button class="sidebar-reveal" type="button" aria-controls="sidebar-body"
+            title="Show the navigation sidebar" hidden>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+           stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M9 6l6 6-6 6"/>
+      </svg>
+      <span class="sidebar-reveal__label">Index</span>
+    </button>
+
+    <main class="wiki-main" id="main-content">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><ol>
+        <li><a href="../index.html">Home</a></li>
+        <li><span aria-current="page">Abnormalities &amp; enemies</span></li>
+      </ol></nav>
+
+      <header class="page-head">
+        <p class="eyebrow">Bestiary</p>
+        <h1 class="page-title">Abnormalities &amp; enemies</h1>
+        <p class="page-desc">Entities manifested from the human mind, contained and harvested by Lobotomy Corporation and fought again in both sequels. This page covers how they are classified, a set of documented examples, and the Ordeals that cannot be contained at all.</p>
+      </header>
+
+      <nav class="toc" aria-labelledby="toc-heading" data-toc>
+        <div class="toc__head">
+          <h2 id="toc-heading">Contents</h2>
+          <button type="button" class="toc__toggle" aria-expanded="true" aria-controls="toc-list">Hide</button>
+        </div>
+        <ol class="toc__list" id="toc-list"></ol>
+      </nav>
+
+      <div class="prose">
+
+        <h2 id="overview">What an Abnormality is</h2>
+        <p>Abnormalities are entities representing concepts born from the human mind: fears, complexes, desires, and stories. The games treat them as a different form of humanity rather than as animals or machines, and because they are fantasies made real they do not obey ordinary physical law.<sup><a href="#ref-1">[1]</a></sup></p>
+        <p>Lobotomy Corporation uses them for study, for power generation and for harvesting E.G.O equipment. The company does not negotiate with them; it contains them in numbered units and sends Agents to work on them.</p>
+        <div class="callout callout--note">
+          <strong class="callout__title">Immortal by construction</strong>
+          <p>Because every Abnormality is a manifested idea, it returns from any wound. Suppression in Lobotomy Corporation does not destroy an Abnormality &mdash; it returns it to its containment unit.</p>
+        </div>
+
+        <h2 id="classification">Classification</h2>
+        <p>Each Abnormality carries a code in the form <strong>Letter&ndash;NN&ndash;NN</strong>. The first letter denotes where the idea came from; the following number denotes the shape or form category; the last is a unique identifier.</p>
+        <div class="table-wrap">
+          <table class="wikitable">
+            <caption>Source letters in the classification code</caption>
+            <thead><tr><th scope="col">Letter</th><th scope="col">Source</th><th scope="col">Meaning</th></tr></thead>
+            <tbody>
+              <tr><td>F</td><td>Fairytale</td><td>Fairy tales, folklore, forgotten stories and urban legends.</td></tr>
+              <tr><td>T</td><td>Trauma</td><td>Traumatic experiences, phobias, or intense emotions.</td></tr>
+              <tr><td>O</td><td>Original</td><td>Originates from beyond the City or reality, or has no clear cause; also the catch-all category.</td></tr>
+              <tr><td>D</td><td>Donation</td><td>Abnormalities created by Tumblbug backers of the original Kickstarter. Optional; not required for completion.</td></tr>
+              <tr><td>M</td><td>Unknown</td><td>Appears in <em>Limbus Company</em>, not in <em>Lobotomy Corporation</em>. The letter is unexplained, though the community notes the examples are mythological.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>The F, T and O designations are documented in the <em>Lobotomy Corporation ArtBook</em>; M appears only in <em>Limbus Company</em> and has no official explanation. The second number is not officially explained either &mdash; the readings of it in circulation are community analysis, and this page does not present them as canon.<sup><a href="#ref-1">[1]</a></sup></p>
+
+        <h2 id="risk">Risk levels</h2>
+        <p>Every Abnormality is graded from <strong>ZAYIN</strong> (safest) through <strong>TETH</strong>, <strong>HE</strong> and <strong>WAW</strong> to <strong>ALEPH</strong> (most dangerous). The same scale grades E.G.O equipment, so a risk level tells you both how hard an entity is to manage and how strong its gear is. The full table is on the <a href="mechanics.html#risk">mechanics page</a>.</p>
+
+        <h2 id="entries">Documented Abnormalities</h2>
+        <p>The six below are documented with verified codes and risk levels. Illustrations are official in-game art, downloaded from the community wiki mirrors credited below.</p>
+        <div class="card-grid" style="margin-top:1.3rem">
+          <article class="media-card media-card--sprite reveal" id="scorched-girl">
+            <span class="media-card__stage"><img src="../assets/images/official/abn-scorched-art.jpg" alt="Official artwork of Scorched Girl" loading="lazy" decoding="async"></span>
+            <div class="media-card__body">
+              <h3>Scorched Girl</h3>
+              <p>A small, charred figure with a matchstick for a body, associated with fire and with the fear of being consumed. It is one of the earliest Abnormalities a player meets, and it reappears in <em>Library of Ruina</em> as a Floor of History Abnormality.</p>
+              <div class="media-card__foot">
+                <span class="chip chip--burgundy">F-01-02</span>
+                <span class="chip chip--gold">TETH</span>
+              </div>
+              <p style="font-size:0.75rem;color:#6d6862;margin:0.6rem 0 0">Breaches when its Qliphoth counter reaches zero; deals Red damage.</p>
+            </div>
+          </article>
+<article class="media-card media-card--sprite reveal" id="mountain">
+            <span class="media-card__stage"><img src="../assets/images/official/abn-mountain.png" alt="Official artwork of Mountain of Smiling Bodies" loading="lazy" decoding="async"></span>
+            <div class="media-card__body">
+              <h3>Mountain of Smiling Bodies</h3>
+              <p>A shifting mound of corpses that grows as it absorbs bodies. Its ALEPH grading places it among the most dangerous containment units in the facility, and its Black damage makes it a threat to both HP and SP.</p>
+              <div class="media-card__foot">
+                <span class="chip chip--burgundy">T-01-75</span>
+                <span class="chip chip--gold">ALEPH</span>
+              </div>
+              <p style="font-size:0.75rem;color:#6d6862;margin:0.6rem 0 0">Breaches; grows stronger as it consumes.</p>
+            </div>
+          </article>
+<article class="media-card media-card--sprite reveal" id="little-red">
+            <span class="media-card__stage"><img src="../assets/images/official/abn-little-red.png" alt="Official artwork of Little Red Riding Hooded Mercenary" loading="lazy" decoding="async"></span>
+            <div class="media-card__body">
+              <h3>Little Red Riding Hooded Mercenary</h3>
+              <p>A fairy-tale Abnormality: a mercenary in a red hood, hunting the wolf. Its work results change depending on how the player treats it, and it is one of the clearer examples of the F (fairytale) classification.</p>
+              <div class="media-card__foot">
+                <span class="chip chip--burgundy">F-01-57</span>
+                <span class="chip chip--gold">WAW</span>
+              </div>
+              <p style="font-size:0.75rem;color:#6d6862;margin:0.6rem 0 0">Breaches; deals Red damage.</p>
+            </div>
+          </article>
+<article class="media-card media-card--sprite reveal" id="queen">
+            <span class="media-card__stage"><img src="../assets/images/official/abn-queen.png" alt="Official artwork of The Queen of Hatred" loading="lazy" decoding="async"></span>
+            <div class="media-card__body">
+              <h3>The Queen of Hatred</h3>
+              <p>A magical-girl Abnormality who announces herself in the name of love and justice. Her mood swings decide whether she fights for the facility or against it, making her one of the more mechanically distinctive WAW units.</p>
+              <div class="media-card__foot">
+                <span class="chip chip--burgundy">O-01-04</span>
+                <span class="chip chip--gold">WAW</span>
+              </div>
+              <p style="font-size:0.75rem;color:#6d6862;margin:0.6rem 0 0">Breaches; deals Black damage; has a snake-like second form.</p>
+            </div>
+          </article>
+<article class="media-card media-card--sprite reveal" id="snow-white">
+            <span class="media-card__stage"><img src="../assets/images/official/abn-snow-white.png" alt="Official artwork of Snow White's Apple" loading="lazy" decoding="async"></span>
+            <div class="media-card__body">
+              <h3>Snow White's Apple</h3>
+              <p>An apple-tree Abnormality drawn from the Snow White fairy tale, with Black damage and a small Qliphoth counter. In <em>Library of Ruina</em> it becomes the Floor of History&rsquo;s realisation encounter.</p>
+              <div class="media-card__foot">
+                <span class="chip chip--burgundy">F-04-42</span>
+                <span class="chip chip--gold">WAW</span>
+              </div>
+              <p style="font-size:0.75rem;color:#6d6862;margin:0.6rem 0 0">Breaches; facility-wide effect.</p>
+            </div>
+          </article>
+<article class="media-card media-card--sprite reveal" id="blue-star">
+            <span class="media-card__stage"><img src="../assets/images/official/abn-blue-star.png" alt="Official artwork of Blue Star" loading="lazy" decoding="async"></span>
+            <div class="media-card__body">
+              <h3>Blue Star</h3>
+              <p>An amalgamation of grey legs protruding from a glowing blue heart, classified O (original) &mdash; it does not derive from a story or a trauma. Its 33 emotional boxes and White damage make it a long, punishing suppression.</p>
+              <div class="media-card__foot">
+                <span class="chip chip--burgundy">O-03-93</span>
+                <span class="chip chip--gold">ALEPH</span>
+              </div>
+              <p style="font-size:0.75rem;color:#6d6862;margin:0.6rem 0 0">Breaches; deals White damage; affects the whole facility.</p>
+            </div>
+          </article>
+        </div>
+
+        <h2 id="ordeal-classes">Ordeals</h2>
+        <p>Ordeals are not Abnormalities. They cannot be contained, they spawn anywhere in the facility, and they are graded by <em>time</em> rather than by risk level.</p>
+        <div class="table-wrap">
+          <table class="wikitable">
+            <caption>The four Ordeal times</caption>
+            <thead><tr><th scope="col">Time</th><th scope="col">When</th><th scope="col">Character</th></tr></thead>
+            <tbody>
+              <tr><td>Dawn</td><td>Earliest in the day</td><td>The first and weakest wave; introduces the mechanic.</td></tr>
+              <tr><td>Noon</td><td>Mid-day</td><td>Stronger waves that demand prepared suppression teams.</td></tr>
+              <tr><td>Dusk</td><td>Late</td><td>Heavy waves; frequently the run-ending event.</td></tr>
+              <tr><td>Midnight</td><td>Latest</td><td>The strongest, reserved for long days.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Within each time there are colour variants &mdash; Amber, Crimson, Green, Indigo and Violet are the ones the community wiki illustrates. Ordeals do not attack their own colour but will attack other Ordeals, Abnormalities and employees alike.<sup><a href="#ref-2">[2]</a></sup></p>
+
+        <h2 id="distortions">Distortions as enemies</h2>
+        <p>From <em>Library of Ruina</em> onwards, a second category of hostile entity exists alongside Abnormalities: <strong>Distortions</strong>. These are former humans who gave in to their emotions after the Seed of Light spread. They are graded by the City as an Urban Nightmare-class threat and appear as bosses throughout <em>Limbus Company</em>&rsquo;s Cantos.<sup><a href="#ref-3">[3]</a></sup></p>
+        <p>The distinction matters for reading the bestiary: an Abnormality is a manifestation of a collective idea, while a Distortion is a specific person&rsquo;s collapse. The <a href="lore.html#distortion">lore page</a> covers the phenomenon itself.</p>
+
+        <div class="references" id="references">
+          <h2>Sources and references</h2>
+          <p class="ref-intro">Codes, risk levels and damage types are transcribed from the Lobotomy Corporation Wiki&rsquo;s per-Abnormality articles, which record the in-game values. Where the underlying meaning is not officially explained, the text says so.</p>
+          <ol class="ref-list">
+            <li id="ref-1"><a href="https://lobotomycorp.fandom.com/wiki/Abnormalities" target="_blank" rel="noopener noreferrer">Lobotomy Corporation Wiki &mdash; Abnormalities</a> (definition, classification code letters) <span class="ref-kind">&mdash; Community wiki (secondary)</span></li>
+            <li id="ref-2"><a href="https://lobotomycorp.fandom.com/wiki/Ordeals" target="_blank" rel="noopener noreferrer">Lobotomy Corporation Wiki &mdash; Ordeals</a> <span class="ref-kind">&mdash; Community wiki (secondary)</span></li>
+            <li id="ref-3"><a href="https://projectmoon.fandom.com/wiki/E.G.O" target="_blank" rel="noopener noreferrer">ProjectMoon Wiki &mdash; E.G.O</a> (Distortions and their threat grading) <span class="ref-kind">&mdash; Community wiki (secondary)</span></li>
+            <li id="ref-4"><a href="https://lobotomycorp.fandom.com/wiki/Scorched_Girl" target="_blank" rel="noopener noreferrer">Lobotomy Corporation Wiki &mdash; Scorched Girl</a> (F-01-02, TETH) <span class="ref-kind">&mdash; Community wiki (secondary)</span></li>
+            <li id="ref-5"><a href="https://lobotomycorp.fandom.com/wiki/Mountain_of_Smiling_Bodies" target="_blank" rel="noopener noreferrer">Lobotomy Corporation Wiki &mdash; Mountain of Smiling Bodies</a> (T-01-75, ALEPH) <span class="ref-kind">&mdash; Community wiki (secondary)</span></li>
+            <li id="ref-6"><a href="https://lobotomycorp.fandom.com/wiki/Little_Red_Riding_Hooded_Mercenary" target="_blank" rel="noopener noreferrer">Lobotomy Corporation Wiki &mdash; Little Red Riding Hooded Mercenary</a> (F-01-57, WAW) <span class="ref-kind">&mdash; Community wiki (secondary)</span></li>
+            <li id="ref-7"><a href="https://lobotomycorp.fandom.com/wiki/The_Queen_of_Hatred" target="_blank" rel="noopener noreferrer">Lobotomy Corporation Wiki &mdash; The Queen of Hatred</a> (O-01-04, WAW) <span class="ref-kind">&mdash; Community wiki (secondary)</span></li>
+            <li id="ref-8"><a href="https://lobotomycorp.fandom.com/wiki/Snow_White%27s_Apple" target="_blank" rel="noopener noreferrer">Lobotomy Corporation Wiki &mdash; Snow White&rsquo;s Apple</a> (F-04-42, WAW) <span class="ref-kind">&mdash; Community wiki (secondary)</span></li>
+            <li id="ref-9"><a href="https://lobotomycorp.fandom.com/wiki/Blue_Star" target="_blank" rel="noopener noreferrer">Lobotomy Corporation Wiki &mdash; Blue Star</a> (O-03-93, ALEPH) <span class="ref-kind">&mdash; Community wiki (secondary)</span></li>
+            <li id="ref-10"><a href="https://en.wikipedia.org/wiki/Lobotomy_Corporation" target="_blank" rel="noopener noreferrer">Wikipedia &mdash; Lobotomy Corporation</a> (Abnormalities and the risk scale) <span class="ref-kind">&mdash; Encyclopedia (secondary)</span></li>
+          </ol>
+        </div>
+
+        <section class="related" aria-labelledby="related-heading">
+          <h2 id="related-heading" data-no-toc>Related articles</h2>
+          <div class="related__grid">
+            <a class="related-card" href="mechanics.html#risk"><span class="related-card__mark" aria-hidden="true">R</span><span class="related-card__body"><span class="related-card__title">Risk levels</span><span class="related-card__cat">Mechanic</span></span></a>
+            <a class="related-card" href="mechanics.html#ego"><span class="related-card__mark" aria-hidden="true">E</span><span class="related-card__body"><span class="related-card__title">E.G.O</span><span class="related-card__cat">Mechanic</span></span></a>
+            <a class="related-card" href="lore.html#distortion"><span class="related-card__mark" aria-hidden="true">L</span><span class="related-card__body"><span class="related-card__title">The Distortion phenomenon</span><span class="related-card__cat">Lore</span></span></a>
+            <a class="related-card" href="mechanics.html#ordeals"><span class="related-card__mark" aria-hidden="true">O</span><span class="related-card__body"><span class="related-card__title">Ordeals</span><span class="related-card__cat">Mechanic</span></span></a>
+          </div>
+        </section>
+
+        <nav class="page-nav" aria-label="Article navigation">
+          <a href="lore.html"><span>Previous</span><b>Story &amp; lore</b></a>
+          <a class="is-next" href="organizations.html"><span>Next</span><b>Organizations</b></a>
+        </nav>
+      </div>
+
+    </main>
+
+  </div>
+
+  <footer class="site-footer">
+    <div class="shell">
+      <div class="site-footer__top">
+        <div class="footer-brand">
+          <img src="../assets/icons/logo.svg" alt="" width="64" height="64" loading="lazy" decoding="async">
+          <div class="footer-brand__text">
+            <span class="brand__name">Project Moon <em>Archive</em></span>
+            <p>An unofficial, community-maintained encyclopedia covering <em>Lobotomy Corporation</em>, <em>Library of Ruina</em> and <em>Limbus Company</em>.</p>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h3>The series</h3>
+          <ul>
+            <li><a href="../pages/games.html#lobotomy">Lobotomy Corporation</a></li>
+            <li><a href="../pages/games.html#ruina">Library of Ruina</a></li>
+            <li><a href="../pages/games.html#limbus">Limbus Company</a></li>
+            <li><a href="../pages/games.html#spin-offs">Spin-offs &amp; web fiction</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Reference</h3>
+          <ul>
+            <li><a href="../pages/characters.html">Character index</a></li>
+            <li><a href="../pages/mechanics.html">Game mechanics</a></li>
+            <li><a href="../pages/abnormalities.html">Abnormalities</a></li>
+            <li><a href="../pages/organizations.html">Organizations</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>About this wiki</h3>
+          <ul>
+            <li><a href="../pages/lore.html">Story &amp; lore</a></li>
+            <li><a href="../pages/lore.html#chronology">Chronology</a></li>
+            <li><a href="../pages/search.html">Search all articles</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="site-footer__bottom">
+        <p>&copy; <span data-year>2025</span> Project Moon Archive. An unofficial fan project. <em>Lobotomy Corporation</em>, <em>Library of Ruina</em>, <em>Limbus Company</em> and all related names are the property of Project Moon. Illustrations are official game art, downloaded from the community wiki mirrors credited on each article.</p>
+        <div class="site-footer__meta">
+          <a href="../pages/lore.html#chronology">Chronology</a>
+          <a href="../pages/search.html">Search</a>
+          <a href="#main-content">Top</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <button class="to-top" type="button" aria-label="Back to top">
+    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+
+  <script src="../js/articles.js"></script>
+  <script src="../js/search.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

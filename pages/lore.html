@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Story &amp; lore · Project Moon Archive</title>
+  <meta name="description" content="The City, its Districts, the Wings, the Seed of Light and the Distortion phenomenon — the shared setting of Lobotomy Corporation, Library of Ruina and Limbus Company.">
+  <meta name="theme-color" content="#0a0a0f">
+  <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="utility-bar">
+      <div class="shell utility-bar__inner">
+        <p><span class="dot" aria-hidden="true"></span> A community encyclopedia for Project Moon&rsquo;s City</p>
+        <div class="utility-bar__links">
+          <a href="../pages/lore.html#chronology">Reading order</a>
+          <a href="../pages/search.html">Search</a>
+          <a href="../pages/games.html">3 games indexed</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="header-main">
+      <div class="shell header-main__inner">
+        <a class="brand" href="../index.html" aria-label="Project Moon Archive — home">
+          <img class="brand__sigil" src="../assets/icons/logo.svg" alt="" width="64" height="64" decoding="async">
+          <span class="brand__text">
+            <span class="brand__name">Project Moon <em>Archive</em></span>
+            <span class="brand__tag">The City &middot; Encyclopedia</span>
+          </span>
+        </a>
+
+        <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+          <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="../pages/characters.html">Characters</a></li>
+            <li><a href="../pages/mechanics.html">Mechanics</a></li>
+            <li><a href="../pages/lore.html" aria-current="page">Lore</a></li>
+            <li><a href="../pages/abnormalities.html">Abnormalities</a></li>
+            <li><a href="../pages/organizations.html">Organizations</a></li>
+            <li><a href="../pages/games.html">Games</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-tools">
+          <form class="search" role="search" data-search-href="../pages/search.html" data-characters-href="../pages/characters.html" onsubmit="return false;">
+            <label class="sr-only" for="global-search">Search the archive</label>
+            <div class="search__field">
+              <svg class="search__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4.4-4.4"/></svg>
+              <input id="global-search" type="search" name="q" placeholder="Search the City&hellip;"
+                     autocomplete="off" spellcheck="false"
+                     aria-autocomplete="list" aria-expanded="false" aria-controls="search-panel">
+              <kbd class="search__kbd" aria-hidden="true">/</kbd>
+            </div>
+            <div class="search__panel" id="search-panel" role="listbox" aria-label="Search results"></div>
+          </form>
+
+          <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation">
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="shell wiki-layout--wide">
+    <aside class="sidebar" aria-label="Site navigation">
+      <div class="sidebar__head">
+        <h2 class="sidebar__title">Archive index</h2>
+        <button class="sidebar__collapse" type="button" aria-expanded="true"
+                aria-controls="sidebar-body" title="Hide the navigation sidebar">
+          <span class="sidebar__collapse-label">Hide</span>
+          <svg class="sidebar__collapse-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+               stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M15 6l-6 6 6 6"/>
+          </svg>
+        </button>
+        <button class="sidebar__toggle" type="button" aria-expanded="false" aria-controls="sidebar-body">
+          Browse <span class="chev" aria-hidden="true"></span>
+        </button>
+      </div>
+      <div class="sidebar__body" id="sidebar-body">
+        <div class="side-group">
+          <button class="side-group__label" type="button" aria-expanded="true" aria-controls="side-explore">
+            Explore
+            <span class="side-group__chevron" aria-hidden="true"></span>
+          </button>
+          <div class="side-group__panel" id="side-explore">
+            <div>
+              <ul>
+              <li><a class="side-link" href="../index.html">Home</a></li>
+              <li><a class="side-link" href="../pages/games.html">Games overview</a></li>
+              <li><a class="side-link" href="../pages/search.html">Search the archive</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="side-group">
+          <button class="side-group__label" type="button" aria-expanded="true" aria-controls="side-characters">
+            Characters
+            <span class="side-group__chevron" aria-hidden="true"></span>
+          </button>
+          <div class="side-group__panel" id="side-characters">
+            <div>
+              <ul>
+              <li><a class="side-link" href="../pages/characters.html">Character index</a></li>
+              <li><a class="side-link" href="../pages/characters.html#sinners">The Sinners</a></li>
+              <li><a class="side-link" href="../pages/characters.html#sephirot">The Sephirah</a></li>
+              <li><a class="side-link" href="../pages/characters.html#patrons">Patron Librarians</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="side-group">
+          <button class="side-group__label" type="button" aria-expanded="false" aria-controls="side-game-mechanics">
+            Game mechanics
+            <span class="side-group__chevron" aria-hidden="true"></span>
+          </button>
+          <div class="side-group__panel" id="side-game-mechanics" hidden>
+            <div>
+              <ul>
+              <li><a class="side-link" href="../pages/mechanics.html">Mechanics overview</a></li>
+              <li><a class="side-link" href="../pages/mechanics.html#enkephalin">Enkephalin &amp; PE-Boxes</a></li>
+              <li><a class="side-link" href="../pages/mechanics.html#work">Work types</a></li>
+              <li><a class="side-link" href="../pages/mechanics.html#risk">Risk levels</a></li>
+              <li><a class="side-link" href="../pages/mechanics.html#ordeals">Ordeals</a></li>
+              <li><a class="side-link" href="../pages/mechanics.html#receptions">Receptions &amp; combat pages</a></li>
+              <li><a class="side-link" href="../pages/mechanics.html#clashes">Clashes &amp; coins</a></li>
+              <li><a class="side-link" href="../pages/mechanics.html#ego">E.G.O</a></li>
+              <li><a class="side-link" href="../pages/mechanics.html#identities">Identities &amp; extraction</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="side-group">
+          <button class="side-group__label" type="button" aria-expanded="false" aria-controls="side-story-and-lore">
+            Story &amp; lore
+            <span class="side-group__chevron" aria-hidden="true"></span>
+          </button>
+          <div class="side-group__panel" id="side-story-and-lore" hidden>
+            <div>
+              <ul>
+              <li><a class="side-link is-active" href="../pages/lore.html">Lore overview</a></li>
+              <li><a class="side-link" href="../pages/lore.html#city">The City</a></li>
+              <li><a class="side-link" href="../pages/lore.html#seed">The Seed of Light</a></li>
+              <li><a class="side-link" href="../pages/lore.html#distortion">The Distortion phenomenon</a></li>
+              <li><a class="side-link" href="../pages/lore.html#boughs">Golden Boughs</a></li>
+              <li><a class="side-link" href="../pages/lore.html#chronology">Chronology</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="side-group">
+          <button class="side-group__label" type="button" aria-expanded="false" aria-controls="side-abnormalities-and-enemies">
+            Abnormalities &amp; enemies
+            <span class="side-group__chevron" aria-hidden="true"></span>
+          </button>
+          <div class="side-group__panel" id="side-abnormalities-and-enemies" hidden>
+            <div>
+              <ul>
+              <li><a class="side-link" href="../pages/abnormalities.html">Bestiary overview</a></li>
+              <li><a class="side-link" href="../pages/abnormalities.html#classification">Classification</a></li>
+              <li><a class="side-link" href="../pages/abnormalities.html#entries">Notable Abnormalities</a></li>
+              <li><a class="side-link" href="../pages/abnormalities.html#ordeal-classes">Ordeal classes</a></li>
+              <li><a class="side-link" href="../pages/abnormalities.html#distortions">Distortions</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="side-group">
+          <button class="side-group__label" type="button" aria-expanded="false" aria-controls="side-organizations-and-factions">
+            Organizations &amp; factions
+            <span class="side-group__chevron" aria-hidden="true"></span>
+          </button>
+          <div class="side-group__panel" id="side-organizations-and-factions" hidden>
+            <div>
+              <ul>
+              <li><a class="side-link" href="../pages/organizations.html">Factions overview</a></li>
+              <li><a class="side-link" href="../pages/organizations.html#head">The Head</a></li>
+              <li><a class="side-link" href="../pages/organizations.html#wings">The Wings</a></li>
+              <li><a class="side-link" href="../pages/organizations.html#fixers">Fixers</a></li>
+              <li><a class="side-link" href="../pages/organizations.html#associations">Associations</a></li>
+              <li><a class="side-link" href="../pages/organizations.html#fingers">The Five Fingers</a></li>
+              <li><a class="side-link" href="../pages/organizations.html#limbus">Limbus Company</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="sidebar__card">
+          <h3>Accuracy notice</h3>
+          <p>Factual claims on this wiki cite the official game listings, the games themselves, or a labelled community wiki. Unverified details are marked or omitted.</p>
+          <a class="link-arrow" href="../pages/search.html">Search the archive &rarr;</a>
+        </div>
+      </div>
+    </aside>
+
+    <button class="sidebar-reveal" type="button" aria-controls="sidebar-body"
+            title="Show the navigation sidebar" hidden>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+           stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M9 6l6 6-6 6"/>
+      </svg>
+      <span class="sidebar-reveal__label">Index</span>
+    </button>
+
+    <main class="wiki-main" id="main-content">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><ol>
+        <li><a href="../index.html">Home</a></li>
+        <li><span aria-current="page">Story &amp; lore</span></li>
+      </ol></nav>
+
+      <header class="page-head">
+        <p class="eyebrow">Reference</p>
+        <h1 class="page-title">Story &amp; lore</h1>
+        <p class="page-desc">The City, the Wings, the Light and the Distortion: the setting that <em>Lobotomy Corporation</em>, <em>Library of Ruina</em> and <em>Limbus Company</em> all share. This page describes the world as the games establish it, and marks where a detail is a late-game reveal.</p>
+      </header>
+
+      <nav class="toc" aria-labelledby="toc-heading" data-toc>
+        <div class="toc__head">
+          <h2 id="toc-heading">Contents</h2>
+          <button type="button" class="toc__toggle" aria-expanded="true" aria-controls="toc-list">Hide</button>
+        </div>
+        <ol class="toc__list" id="toc-list"></ol>
+      </nav>
+
+      <div class="prose">
+
+        <h2 id="setting">The setting in brief</h2>
+        <p>Every Project Moon game takes place in the same place: <strong>the City</strong>, a dystopian metropolis of twenty-six <strong>Districts</strong>. Each District is split into a <strong>Nest</strong> &mdash; the urban area supported by the corporations &mdash; and the <strong>Backstreets</strong>, which the corporations do not police. Each District is governed by a <strong>Wing</strong>, a megacorporation named after a letter of the alphabet and powered by a unique technology called a <strong>Singularity</strong>.</p>
+        <p>Above the Wings sits <strong>the Head</strong>, which enforces the City&rsquo;s taboos. Below and between them work the <strong>Fixers</strong>, licensed mercenaries graded from 9 to 1, and the <strong>Syndicates</strong> that run the Backstreets.<sup><a href="#ref-1">[1]</a></sup></p>
+        <div class="callout callout--note">
+          <strong class="callout__title">A note on canonicity</strong>
+          <p>All three games are set in this world, but they are set at different times and follow different casts. This page flags which game establishes each fact so that, for example, a detail from <em>Limbus Company</em> is not read back into <em>Lobotomy Corporation</em> as if it had always been true.</p>
+        </div>
+
+        <h2 id="city">The City</h2>
+        <p>The City is divided into twenty-six Districts, each with its own technology level, culture and local customs. <em>Limbus Company</em>&rsquo;s official site makes the point that customs vary wildly between Nests &mdash; what is courtesy in one Nest can be a grave insult in the next &mdash; and advises reading up on local taboos before travelling.<sup><a href="#ref-2">[2]</a></sup></p>
+        <h3>Nests and Backstreets</h3>
+        <p>A Nest is the part of a District the resident Wing maintains. The Backstreets are everything outside that protection: poorer, unregulated, and largely controlled by Syndicates. The distinction matters in every game, but it is sharpest in <em>Library of Ruina</em> and <em>Limbus Company</em>, where characters move constantly between the two.</p>
+        <h3>Singularities</h3>
+        <p>Each Wing holds a Singularity &mdash; a technology that bends the ordinary laws of physics, patented by the Head and defended fiercely. Lobotomy Corporation&rsquo;s Singularity is <strong>Cogito</strong>, the substance that lets the company extract and materialise ideas from the human mind.<sup><a href="#ref-3">[3]</a></sup></p>
+
+        <h2 id="seed">The Seed of Light</h2>
+        <p>The <strong>Seed of Light</strong> was Carmen&rsquo;s project: an attempt to give the people of the City the light of their own potential and so break the cycle of suffering the City runs on. The project is the reason Lobotomy Corporation exists in the form the first game depicts.<sup><a href="#ref-4">[4]</a></sup></p>
+        <h3>White Nights and Dark Days</h3>
+        <p>At the end of <em>Lobotomy Corporation</em>&rsquo;s true ending, the Seed of Light is released. The period that follows is called the <strong>White Nights and Dark Days</strong>. Angela takes the remainder of the light for herself, and the City is left with an incomplete seed &mdash; people must now reach their own potential individually, or fail to.<sup><a href="#ref-5">[5]</a></sup></p>
+        <div class="callout callout--spoiler">
+          <strong class="callout__title">Spoiler notice</strong>
+          <p>The White Nights and Dark Days are the hinge between the first and second games. If you intend to play <em>Lobotomy Corporation</em> unspoiled, stop reading this page here.</p>
+        </div>
+
+        <h2 id="distortion">The Distortion phenomenon</h2>
+        <p>After the Seed of Light spreads, people under intense emotional pressure begin to hear the voice of a woman. Those who listen and obey it transform into monstrous entities called <strong>Distortions</strong>. Those who refuse it may instead manifest <strong>E.G.O</strong> &mdash; equipment and abilities drawn from their own mind.<sup><a href="#ref-6">[6]</a></sup></p>
+        <p>The phenomenon is graded as an <strong>Urban Nightmare</strong>-class threat in the City&rsquo;s own classification, which is why so many organisations begin investigating it. <em>The Distortion Detective</em>, a web novel set during <em>Library of Ruina</em>, follows one such investigation; <em>Limbus Company</em> is built around the aftermath.<sup><a href="#ref-7">[7]</a></sup></p>
+        <h3>How it differs from an Abnormality</h3>
+        <p>Distortions resemble Abnormalities but are not the same thing. An Abnormality arises from humanity&rsquo;s collective unconscious and, in Lobotomy Corporation&rsquo;s case, was largely manufactured through experimentation. A Distortion is an individual human, transformed by their own emotions. The distinction is stated explicitly by the ProjectMoon Wiki and is consistent with how both games treat the two categories.<sup><a href="#ref-6">[6]</a></sup></p>
+
+        <h2 id="boughs">Golden Boughs</h2>
+        <p><strong>Golden Boughs</strong> are small, branch-shaped objects that glow gold. They are the main objective of <em>Limbus Company</em>&rsquo;s LCB department. Vergilius describes them as a potent energy source holding the essence of many technological marvels, and they are found in the underground remnants of old Lobotomy Corporation branches scattered across the City.<sup><a href="#ref-8">[8]</a></sup></p>
+        <h3>Resonance</h3>
+        <p>When the bus comes close to a Bough, it resonates with a specific Sinner and displays that Sinner&rsquo;s memories to everyone nearby. This is the game&rsquo;s narrative device for its Cantos: each Bough is tied to the Sinner whose past it unlocks.<sup><a href="#ref-8">[8]</a></sup></p>
+
+        <h2 id="chronology">Chronology</h2>
+        <p>The order below is release order, which is also the order the games expect you to experience them in. It is not the in-universe chronological order of every scene &mdash; <em>Leviathan</em> and <em>The Distortion Detective</em> deliberately overlap the games.</p>
+        <ol class="timeline">
+          <li>
+            <span class="timeline__when">2018</span>
+            <span class="timeline__what">Lobotomy Corporation</span>
+            <p class="timeline__desc">The first game. Facility X-394, the Sephirot, the Seed of Light. Its true ending is the starting point for everything else.</p>
+          </li>
+          <li>
+            <span class="timeline__when">2020&ndash;2021</span>
+            <span class="timeline__what">WonderLab (comic)</span>
+            <p class="timeline__desc">Set in Lobotomy Corporation branch O-5681 during the first game. Note that the comic was withdrawn at its author&rsquo;s request in 2023 and is no longer considered canon by the community wiki.<sup><a href="#ref-9">[9]</a></sup></p>
+          </li>
+          <li>
+            <span class="timeline__when">2020&ndash;2021</span>
+            <span class="timeline__what">The Distortion Detective (web novel)</span>
+            <p class="timeline__desc">Set in District 14 after Lobotomy Corporation and during Library of Ruina. Follows Detective Moses and her assistant Ezra. The novel was cancelled in favour of a planned game adaptation.<sup><a href="#ref-7">[7]</a></sup></p>
+          </li>
+          <li>
+            <span class="timeline__when">2021</span>
+            <span class="timeline__what">Library of Ruina</span>
+            <p class="timeline__desc">The direct sequel. Angela&rsquo;s Library, the receptions, and the City&rsquo;s discovery of the Distortion phenomenon.</p>
+          </li>
+          <li>
+            <span class="timeline__when">2022</span>
+            <span class="timeline__what">Leviathan (web novel / manhwa)</span>
+            <p class="timeline__desc">An interquel between Library of Ruina&rsquo;s true ending and Limbus Company&rsquo;s opening. Introduces Vergilius and Charon.<sup><a href="#ref-10">[10]</a></sup></p>
+          </li>
+          <li>
+            <span class="timeline__when">2023&ndash;</span>
+            <span class="timeline__what">Limbus Company</span>
+            <p class="timeline__desc">The third game, delivered in Cantos with Intervallos between them. Ongoing, so its story is not yet complete.</p>
+          </li>
+        </ol>
+
+        <h2 id="themes">Themes and framing</h2>
+        <p>Project Moon&rsquo;s writing returns to a small set of questions across all three games: whether a person can be reduced to their function, whether suffering can be redeemed, and whether a collective can hold together under pressure. The games state these through structure as much as dialogue &mdash; <em>Lobotomy Corporation</em> makes you manage people as resources, <em>Library of Ruina</em> makes you read them as books, and <em>Limbus Company</em> makes you command a crew that resents being commanded.<sup><a href="#ref-1">[1]</a></sup><sup><a href="#ref-4">[4]</a></sup></p>
+        <div class="callout callout--verify">
+          <strong class="callout__title">Interpretation, not canon</strong>
+          <p>The paragraph above is an editorial reading of the three games&rsquo; design, not a statement the games make about themselves. It is included because readers arrive with this question constantly, and it is labelled so it is not confused with canon.</p>
+        </div>
+
+        <div class="references" id="references">
+          <h2>Sources and references</h2>
+          <p class="ref-intro">Lore pages are the easiest place to accidentally publish fan theory as fact. Everything below is either stated by an official source, summarised by a peer-reviewed-style encyclopedia entry, or explicitly attributed to a community wiki.</p>
+          <ol class="ref-list">
+            <li id="ref-1"><a href="https://en.wikipedia.org/wiki/Limbus_Company" target="_blank" rel="noopener noreferrer">Wikipedia &mdash; Limbus Company</a> (the City, Districts, Wings, Singularities, Fixers, the Head) <span class="ref-kind">&mdash; Encyclopedia (secondary)</span></li>
+            <li id="ref-2"><a href="https://limbuscompany.global/" target="_blank" rel="noopener noreferrer">Limbus Company &mdash; official website</a> (the City and its 26 Districts) <span class="ref-kind">&mdash; Official (primary)</span></li>
+            <li id="ref-3"><a href="https://en.wikipedia.org/wiki/Lobotomy_Corporation" target="_blank" rel="noopener noreferrer">Wikipedia &mdash; Lobotomy Corporation</a> (Cogito, Enkephalin, Wings of the World) <span class="ref-kind">&mdash; Encyclopedia (secondary)</span></li>
+            <li id="ref-4"><a href="https://lobotomycorp.fandom.com/wiki/Carmen" target="_blank" rel="noopener noreferrer">Lobotomy Corporation Wiki &mdash; Carmen</a> (the Seed of Light project) <span class="ref-kind">&mdash; Community wiki (secondary)</span></li>
+            <li id="ref-5"><a href="https://projectmoon.fandom.com/wiki/White_Days_and_Dark_Nights" target="_blank" rel="noopener noreferrer">ProjectMoon Wiki &mdash; White Days and Dark Nights</a> <span class="ref-kind">&mdash; Community wiki (secondary)</span></li>
+            <li id="ref-6"><a href="https://projectmoon.fandom.com/wiki/E.G.O" target="_blank" rel="noopener noreferrer">ProjectMoon Wiki &mdash; E.G.O</a> (E.G.O vs Distortion, Urban Nightmare grading) <span class="ref-kind">&mdash; Community wiki (secondary)</span></li>
+            <li id="ref-7"><a href="https://projectmoon.fandom.com/wiki/Distortion_Detective" target="_blank" rel="noopener noreferrer">ProjectMoon Wiki &mdash; Distortion Detective</a> <span class="ref-kind">&mdash; Community wiki (secondary)</span></li>
+            <li id="ref-8"><a href="https://limbuscompany.fandom.com/wiki/Golden_Bough" target="_blank" rel="noopener noreferrer">Limbus Company Wiki &mdash; Golden Bough</a> <span class="ref-kind">&mdash; Community wiki (secondary)</span></li>
+            <li id="ref-9"><a href="https://projectmoon.fandom.com/wiki/WonderLab" target="_blank" rel="noopener noreferrer">ProjectMoon Wiki &mdash; WonderLab</a> (status of the comic) <span class="ref-kind">&mdash; Community wiki (secondary)</span></li>
+            <li id="ref-10"><a href="https://en.wikipedia.org/wiki/Library_of_Ruina" target="_blank" rel="noopener noreferrer">Wikipedia &mdash; Library of Ruina</a> (<em>Leviathan</em> as an interquel) <span class="ref-kind">&mdash; Encyclopedia (secondary)</span></li>
+          </ol>
+        </div>
+
+        <section class="related" aria-labelledby="related-heading">
+          <h2 id="related-heading" data-no-toc>Related articles</h2>
+          <div class="related__grid">
+            <a class="related-card" href="organizations.html#head"><span class="related-card__mark" aria-hidden="true">H</span><span class="related-card__body"><span class="related-card__title">The Head</span><span class="related-card__cat">Organization</span></span></a>
+            <a class="related-card" href="mechanics.html#ego"><span class="related-card__mark" aria-hidden="true">E</span><span class="related-card__body"><span class="related-card__title">E.G.O</span><span class="related-card__cat">Mechanic</span></span></a>
+            <a class="related-card" href="character.html?id=carmen"><span class="related-card__mark" aria-hidden="true">C</span><span class="related-card__body"><span class="related-card__title">Carmen</span><span class="related-card__cat">Character</span></span></a>
+            <a class="related-card" href="abnormalities.html"><span class="related-card__mark" aria-hidden="true">A</span><span class="related-card__body"><span class="related-card__title">Abnormalities</span><span class="related-card__cat">Bestiary</span></span></a>
+          </div>
+        </section>
+
+        <nav class="page-nav" aria-label="Article navigation">
+          <a href="mechanics.html"><span>Previous</span><b>Game mechanics</b></a>
+          <a class="is-next" href="abnormalities.html"><span>Next</span><b>Abnormalities &amp; enemies</b></a>
+        </nav>
+      </div>
+
+    </main>
+
+  </div>
+
+  <footer class="site-footer">
+    <div class="shell">
+      <div class="site-footer__top">
+        <div class="footer-brand">
+          <img src="../assets/icons/logo.svg" alt="" width="64" height="64" loading="lazy" decoding="async">
+          <div class="footer-brand__text">
+            <span class="brand__name">Project Moon <em>Archive</em></span>
+            <p>An unofficial, community-maintained encyclopedia covering <em>Lobotomy Corporation</em>, <em>Library of Ruina</em> and <em>Limbus Company</em>.</p>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h3>The series</h3>
+          <ul>
+            <li><a href="../pages/games.html#lobotomy">Lobotomy Corporation</a></li>
+            <li><a href="../pages/games.html#ruina">Library of Ruina</a></li>
+            <li><a href="../pages/games.html#limbus">Limbus Company</a></li>
+            <li><a href="../pages/games.html#spin-offs">Spin-offs &amp; web fiction</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Reference</h3>
+          <ul>
+            <li><a href="../pages/characters.html">Character index</a></li>
+            <li><a href="../pages/mechanics.html">Game mechanics</a></li>
+            <li><a href="../pages/abnormalities.html">Abnormalities</a></li>
+            <li><a href="../pages/organizations.html">Organizations</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>About this wiki</h3>
+          <ul>
+            <li><a href="../pages/lore.html">Story &amp; lore</a></li>
+            <li><a href="../pages/lore.html#chronology">Chronology</a></li>
+            <li><a href="../pages/search.html">Search all articles</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="site-footer__bottom">
+        <p>&copy; <span data-year>2025</span> Project Moon Archive. An unofficial fan project. <em>Lobotomy Corporation</em>, <em>Library of Ruina</em>, <em>Limbus Company</em> and all related names are the property of Project Moon. Illustrations are official game art, downloaded from the community wiki mirrors credited on each article.</p>
+        <div class="site-footer__meta">
+          <a href="../pages/lore.html#chronology">Chronology</a>
+          <a href="../pages/search.html">Search</a>
+          <a href="#main-content">Top</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <button class="to-top" type="button" aria-label="Back to top">
+    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+
+  <script src="../js/articles.js"></script>
+  <script src="../js/search.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

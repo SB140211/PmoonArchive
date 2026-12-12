@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Organizations &amp; factions · Project Moon Archive</title>
+  <meta name="description" content="The Head, the Wings, Fixers and grades, the numbered Associations, the Five Fingers and Limbus Company — the power structure of the City.">
+  <meta name="theme-color" content="#0a0a0f">
+  <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="utility-bar">
+      <div class="shell utility-bar__inner">
+        <p><span class="dot" aria-hidden="true"></span> A community encyclopedia for Project Moon&rsquo;s City</p>
+        <div class="utility-bar__links">
+          <a href="../pages/lore.html#chronology">Reading order</a>
+          <a href="../pages/search.html">Search</a>
+          <a href="../pages/games.html">3 games indexed</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="header-main">
+      <div class="shell header-main__inner">
+        <a class="brand" href="../index.html" aria-label="Project Moon Archive — home">
+          <img class="brand__sigil" src="../assets/icons/logo.svg" alt="" width="64" height="64" decoding="async">
+          <span class="brand__text">
+            <span class="brand__name">Project Moon <em>Archive</em></span>
+            <span class="brand__tag">The City &middot; Encyclopedia</span>
+          </span>
+        </a>
+
+        <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+          <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="../pages/characters.html">Characters</a></li>
+            <li><a href="../pages/mechanics.html">Mechanics</a></li>
+            <li><a href="../pages/lore.html">Lore</a></li>
+            <li><a href="../pages/abnormalities.html">Abnormalities</a></li>
+            <li><a href="../pages/organizations.html" aria-current="page">Organizations</a></li>
+            <li><a href="../pages/games.html">Games</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-tools">
+          <form class="search" role="search" data-search-href="../pages/search.html" data-characters-href="../pages/characters.html" onsubmit="return false;">
+            <label class="sr-only" for="global-search">Search the archive</label>
+            <div class="search__field">
+              <svg class="search__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4.4-4.4"/></svg>
+              <input id="global-search" type="search" name="q" placeholder="Search the City&hellip;"
+                     autocomplete="off" spellcheck="false"
+                     aria-autocomplete="list" aria-expanded="false" aria-controls="search-panel">
+              <kbd class="search__kbd" aria-hidden="true">/</kbd>
+            </div>
+            <div class="search__panel" id="search-panel" role="listbox" aria-label="Search results"></div>
+          </form>
+
+          <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation">
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="shell wiki-layout--wide">
+    <aside class="sidebar" aria-label="Site navigation">
+      <div class="sidebar__head">
+        <h2 class="sidebar__title">Archive index</h2>
+        <button class="sidebar__collapse" type="button" aria-expanded="true"
+                aria-controls="sidebar-body" title="Hide the navigation sidebar">
+          <span class="sidebar__collapse-label">Hide</span>
+          <svg class="sidebar__collapse-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+               stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M15 6l-6 6 6 6"/>
+          </svg>
+        </button>
+        <button class="sidebar__toggle" type="button" aria-expanded="false" aria-controls="sidebar-body">
+          Browse <span class="chev" aria-hidden="true"></span>
+        </button>
+      </div>
+      <div class="sidebar__body" id="sidebar-body">
+        <div class="side-group">
+          <button class="side-group__label" type="button" aria-expanded="true" aria-controls="side-explore">
+            Explore
+            <span class="side-group__chevron" aria-hidden="true"></span>
+          </button>
+          <div class="side-group__panel" id="side-explore">
+            <div>
+              <ul>
+              <li><a class="side-link" href="../index.html">Home</a></li>
+              <li><a class="side-link" href="../pages/games.html">Games overview</a></li>
+              <li><a class="side-link" href="../pages/search.html">Search the archive</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="side-group">
+          <button class="side-group__label" type="button" aria-expanded="true" aria-controls="side-characters">
+            Characters
+            <span class="side-group__chevron" aria-hidden="true"></span>
+          </button>
+          <div class="side-group__panel" id="side-characters">
+            <div>
+              <ul>
+              <li><a class="side-link" href="../pages/characters.html">Character index</a></li>
+              <li><a class="side-link" href="../pages/characters.html#sinners">The Sinners</a></li>
+              <li><a class="side-link" href="../pages/characters.html#sephirot">The Sephirah</a></li>
+              <li><a class="side-link" href="../pages/characters.html#patrons">Patron Librarians</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="side-group">
+          <button class="side-group__label" type="button" aria-expanded="false" aria-controls="side-game-mechanics">
+            Game mechanics
+            <span class="side-group__chevron" aria-hidden="true"></span>
+          </button>
+          <div class="side-group__panel" id="side-game-mechanics" hidden>
+            <div>
+              <ul>
+              <li><a class="side-link" href="../pages/mechanics.html">Mechanics overview</a></li>
+              <li><a class="side-link" href="../pages/mechanics.html#enkephalin">Enkephalin &amp; PE-Boxes</a></li>
+              <li><a class="side-link" href="../pages/mechanics.html#work">Work types</a></li>
+              <li><a class="side-link" href="../pages/mechanics.html#risk">Risk levels</a></li>
+              <li><a class="side-link" href="../pages/mechanics.html#ordeals">Ordeals</a></li>
+              <li><a class="side-link" href="../pages/mechanics.html#receptions">Receptions &amp; combat pages</a></li>
+              <li><a class="side-link" href="../pages/mechanics.html#clashes">Clashes &amp; coins</a></li>
+              <li><a class="side-link" href="../pages/mechanics.html#ego">E.G.O</a></li>
+              <li><a class="side-link" href="../pages/mechanics.html#identities">Identities &amp; extraction</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="side-group">
+          <button class="side-group__label" type="button" aria-expanded="false" aria-controls="side-story-and-lore">
+            Story &amp; lore
+            <span class="side-group__chevron" aria-hidden="true"></span>
+          </button>
+          <div class="side-group__panel" id="side-story-and-lore" hidden>
+            <div>
+              <ul>
+              <li><a class="side-link" href="../pages/lore.html">Lore overview</a></li>
+              <li><a class="side-link" href="../pages/lore.html#city">The City</a></li>
+              <li><a class="side-link" href="../pages/lore.html#seed">The Seed of Light</a></li>
+              <li><a class="side-link" href="../pages/lore.html#distortion">The Distortion phenomenon</a></li>
+              <li><a class="side-link" href="../pages/lore.html#boughs">Golden Boughs</a></li>
+              <li><a class="side-link" href="../pages/lore.html#chronology">Chronology</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="side-group">
+          <button class="side-group__label" type="button" aria-expanded="false" aria-controls="side-abnormalities-and-enemies">
+            Abnormalities &amp; enemies
+            <span class="side-group__chevron" aria-hidden="true"></span>
+          </button>
+          <div class="side-group__panel" id="side-abnormalities-and-enemies" hidden>
+            <div>
+              <ul>
+              <li><a class="side-link" href="../pages/abnormalities.html">Bestiary overview</a></li>
+              <li><a class="side-link" href="../pages/abnormalities.html#classification">Classification</a></li>
+              <li><a class="side-link" href="../pages/abnormalities.html#entries">Notable Abnormalities</a></li>
+              <li><a class="side-link" href="../pages/abnormalities.html#ordeal-classes">Ordeal classes</a></li>
+              <li><a class="side-link" href="../pages/abnormalities.html#distortions">Distortions</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="side-group">
+          <button class="side-group__label" type="button" aria-expanded="false" aria-controls="side-organizations-and-factions">
+            Organizations &amp; factions
+            <span class="side-group__chevron" aria-hidden="true"></span>
+          </button>
+          <div class="side-group__panel" id="side-organizations-and-factions" hidden>
+            <div>
+              <ul>
+              <li><a class="side-link is-active" href="../pages/organizations.html">Factions overview</a></li>
+              <li><a class="side-link" href="../pages/organizations.html#head">The Head</a></li>
+              <li><a class="side-link" href="../pages/organizations.html#wings">The Wings</a></li>
+              <li><a class="side-link" href="../pages/organizations.html#fixers">Fixers</a></li>
+              <li><a class="side-link" href="../pages/organizations.html#associations">Associations</a></li>
+              <li><a class="side-link" href="../pages/organizations.html#fingers">The Five Fingers</a></li>
+              <li><a class="side-link" href="../pages/organizations.html#limbus">Limbus Company</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="sidebar__card">
+          <h3>Accuracy notice</h3>
+          <p>Factual claims on this wiki cite the official game listings, the games themselves, or a labelled community wiki. Unverified details are marked or omitted.</p>
+          <a class="link-arrow" href="../pages/search.html">Search the archive &rarr;</a>
+        </div>
+      </div>
+    </aside>
+
+    <button class="sidebar-reveal" type="button" aria-controls="sidebar-body"
+            title="Show the navigation sidebar" hidden>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+           stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M9 6l6 6-6 6"/>
+      </svg>
+      <span class="sidebar-reveal__label">Index</span>
+    </button>
+
+    <main class="wiki-main" id="main-content">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><ol>
+        <li><a href="../index.html">Home</a></li>
+        <li><span aria-current="page">Organizations &amp; factions</span></li>
+      </ol></nav>
+
+      <header class="page-head">
+        <p class="eyebrow">Reference</p>
+        <h1 class="page-title">Organizations &amp; factions</h1>
+        <p class="page-desc">The City is run by corporations, policed by a body nobody can name, and staffed by mercenaries who take the jobs nobody else will. This page maps the power structure that all three games share.</p>
+      </header>
+
+      <nav class="toc" aria-labelledby="toc-heading" data-toc>
+        <div class="toc__head">
+          <h2 id="toc-heading">Contents</h2>
+          <button type="button" class="toc__toggle" aria-expanded="true" aria-controls="toc-list">Hide</button>
+        </div>
+        <ol class="toc__list" id="toc-list"></ol>
+      </nav>
+
+      <div class="prose">
+
+        <h2 id="structure">How power is arranged</h2>
+        <p>Three layers matter. At the top is <strong>the Head</strong>, which governs the City and enforces its taboos. Below it are the <strong>Wings</strong>, the twenty-six corporations that each run a Nest. Below them &mdash; and overlapping the Backstreets &mdash; are the <strong>Fixers</strong> and their <strong>Associations</strong>, and the criminal <strong>Syndicates</strong>, of which the <strong>Five Fingers</strong> are the largest.<sup><a href="#ref-1">[1]</a></sup></p>
+        <div class="callout callout--note">
+          <strong class="callout__title">A hierarchy, not a government</strong>
+          <p>The Head is not an administration in the ordinary sense. It is described as reclusive, and its law enforcement is handled by named agents rather than by institutions the reader ever sees.</p>
+        </div>
+
+        <h2 id="head">The Head</h2>
+        <p>The <strong>Head</strong> is the governing body of the City, resident in the Nest of <strong>District 1</strong>, and it directly controls <strong>A Corp</strong>. Its membership is unknown; the community wiki notes that anyone who tries to investigate the Head&rsquo;s identity tends to disappear.<sup><a href="#ref-2">[2]</a></sup></p>
+        <h3>The three enforcers</h3>
+        <div class="table-wrap">
+          <table class="wikitable">
+            <caption>The Head&rsquo;s instruments</caption>
+            <thead><tr><th scope="col">Body</th><th scope="col">Role</th></tr></thead>
+            <tbody>
+              <tr><td>Arbiters</td><td>Agents who use Singularities, powerful enough to lay waste to a Wing.</td></tr>
+              <tr><td>The Claw</td><td>Executioners sent to silence opposition.</td></tr>
+              <tr><td>The Eye</td><td>Beholders; the Head&rsquo;s surveillance apparatus.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h3>Taboos</h3>
+        <p>The Head&rsquo;s laws are absolute and short. The three the community wiki records are: no sentient AI; restrictions on guns; and any clone must either be killed or moved out of the area.<sup><a href="#ref-2">[2]</a></sup> The first of these is why Angela&rsquo;s existence is a legal problem in <em>Library of Ruina</em>.</p>
+
+        <h2 id="wings">The Wings</h2>
+        <p>There are twenty-six <strong>Wings</strong>, one per District, each holding a <strong>Singularity</strong> &mdash; a technology that bends the laws of physics. The Head patents each Singularity and the Wings defend their patents fiercely. A Wing governs the Nest of its District and generally leaves the Backstreets alone, though it will punish rule-breakers anywhere in the District.<sup><a href="#ref-3">[3]</a></sup></p>
+        <div class="table-wrap">
+          <table class="wikitable">
+            <caption>Wings named in the games</caption>
+            <thead><tr><th scope="col">Wing</th><th scope="col">Known for</th><th scope="col">Game</th></tr></thead>
+            <tbody>
+              <tr><td>L Corp</td><td>Lobotomy Corporation. Cogito, Enkephalin, Abnormality containment.</td><td><em>Lobotomy Corporation</em></td></tr>
+              <tr><td>A Corp</td><td>Controlled directly by the Head; District 1.</td><td>All three</td></tr>
+              <tr><td>N Corp</td><td>District 14; employs Taboo Hunters to enforce its local taboos.</td><td><em>Limbus Company</em></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>After Lobotomy Corporation falls, no official Wing governs the Nest of District 12 &mdash; the Library occupies the site of the former L Corp headquarters. The resulting power vacuum is the subject of a great deal of <em>Library of Ruina</em> and <em>Limbus Company</em> plotting.<sup><a href="#ref-3">[3]</a></sup></p>
+
+        <h2 id="fixers">Fixers</h2>
+        <p><strong>Fixers</strong> are licensed mercenaries. Their work ranges from combat, assassination and Ruins expeditions to contract negotiation and intelligence gathering. Becoming licensed is as simple as passing a physical test administered by the Hana Association; surviving afterwards is the hard part.<sup><a href="#ref-4">[4]</a></sup></p>
+        <h3>Grades</h3>
+        <p>Each Fixer holds a grade from <strong>9</strong> (lowest) to <strong>1</strong> (highest). Fixers who perform feats beyond Grade 1, or who become famous enough, are promoted to <strong>Color Fixer</strong> and granted a title built from a colour and a concept. Known Color titles in the games include:</p>
+        <ul>
+          <li><strong>The Red Gaze</strong> &mdash; Vergilius (<em>Limbus Company</em>)</li>
+          <li><strong>The Black Silence</strong> &mdash; Roland (<em>Library of Ruina</em>)</li>
+          <li><strong>The Red Mist</strong> &mdash; Kali, later Gebura (<em>Lobotomy Corporation</em> / <em>Library of Ruina</em>)</li>
+          <li><strong>The Purple Tear</strong> &mdash; Iori (<em>Library of Ruina</em>)</li>
+          <li><strong>The Blue Reverberation</strong> &mdash; Argalia (<em>Library of Ruina</em>)</li>
+        </ul>
+        <h3>Offices</h3>
+        <p>Fixers organise into <strong>Offices</strong>, which function as both business and home base. Offices are periodically raided by Syndicates, and the death rate is high enough that Fixers tend not to form close attachments to colleagues.<sup><a href="#ref-4">[4]</a></sup></p>
+
+        <h2 id="associations">Associations</h2>
+        <p><strong>Associations</strong> are the large professional bodies that coordinate Fixer work: security, combat, assassination, intelligence, patenting and trade. Each is named after the word for a number in a different language, and the numbers run from 1 to 12.<sup><a href="#ref-5">[5]</a></sup></p>
+        <div class="table-wrap">
+          <table class="wikitable">
+            <caption>The numbered Associations</caption>
+            <thead><tr><th scope="col">#</th><th scope="col">Name</th><th scope="col">Language</th><th scope="col">Speciality</th></tr></thead>
+            <tbody>
+              <tr><td>1</td><td>Hana</td><td>Korean</td><td>Leads the Associations; grades Fixers, Offices and City hazards.</td></tr>
+              <tr><td>2</td><td>Zwei</td><td>German</td><td>Public safety and defence; acts as a police force.</td></tr>
+              <tr><td>3</td><td>Tres</td><td>Spanish</td><td>Manages Workshops and reviews Workshop weaponry.</td></tr>
+              <tr><td>4</td><td>Shi</td><td>Japanese / Chinese</td><td>Assassination and stealth.</td></tr>
+              <tr><td>5</td><td>Cinq</td><td>French</td><td>Dueling.</td></tr>
+              <tr><td>6</td><td>Liu</td><td>Chinese</td><td>Direct combat and warfare.</td></tr>
+              <tr><td>7</td><td>Seven</td><td>English</td><td>Information collection.</td></tr>
+              <tr><td>8</td><td>Eight</td><td>English</td><td>Not yet detailed in the sources consulted.</td></tr>
+              <tr><td>9</td><td>Devyat&rsquo;</td><td>Russian</td><td>Transportation and delivery.</td></tr>
+              <tr><td>10</td><td>Dieci</td><td>Italian</td><td>Knowledge gathering and charity.</td></tr>
+              <tr><td>11</td><td>&Ouml;ufi</td><td>Swiss German</td><td>Oversees trades and deals.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="font-size:0.82rem;color:#6d6862">The twelve-number pattern is the Associations&rsquo; defining quirk; the community wiki notes that &ldquo;hana&rdquo; is Korean for one and &ldquo;zwei&rdquo; German for two. This page reproduces only the entries whose specialities are documented, and marks the one it cannot verify.</p>
+
+        <h2 id="fingers">The Five Fingers</h2>
+        <p>Ranked as <strong>Stars of the City</strong>, the <strong>Five Fingers</strong> are the largest and most powerful Syndicates in the Backstreets, with influence comparable to a Wing&rsquo;s. Each finger is named for a digit.<sup><a href="#ref-6">[6]</a></sup></p>
+        <ul>
+          <li><strong>The Thumb</strong></li>
+          <li><strong>The Index</strong></li>
+          <li><strong>The Middle</strong></li>
+          <li><strong>The Ring</strong></li>
+          <li><strong>The Pinky</strong></li>
+        </ul>
+        <p>Each has its own culture, creed and territory, and members who break a Finger&rsquo;s rules face severe punishment. The Fingers are rivals with one another as often as they cooperate, and their combined weight is such that even the Head&rsquo;s agents cannot easily impose on them.<sup><a href="#ref-6">[6]</a></sup></p>
+
+        <h2 id="limbus">Limbus Company</h2>
+        <p><strong>Limbus Company</strong> is the organisation at the centre of the third game. It capitalised on Lobotomy Corporation&rsquo;s fall and operates a bus department &mdash; the <strong>LCB</strong> &mdash; staffed by thirteen Sinners under Dante&rsquo;s management, with Vergilius as guide and Charon as driver.<sup><a href="#ref-7">[7]</a></sup></p>
+        <h3>Departments</h3>
+        <div class="table-wrap">
+          <table class="wikitable">
+            <caption>Known Limbus Company departments</caption>
+            <thead><tr><th scope="col">Department</th><th scope="col">Function</th></tr></thead>
+            <tbody>
+              <tr><td>LCB</td><td>The bus department. Dante, the Sinners, Vergilius and Charon.</td></tr>
+              <tr><td>LCA</td><td>&ldquo;Special operations unit&rdquo;, per Faust. Operatives wear monocular headgear.</td></tr>
+              <tr><td>LCD</td><td>Referenced in-game; not documented in the sources consulted for this page.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>The company&rsquo;s stated objectives are to recover E.G.O equipment from the fallen Wing, gather Enkephalin, contain Abnormalities and obtain the Golden Boughs. The community wiki records a claim from an in-game character that the Bough operations are a side task, and that the company&rsquo;s real ambition is to position itself as the corporate counterpart to a proposed thirteenth Association &mdash; a claim attributed to that character rather than stated by the game itself.<sup><a href="#ref-7">[7]</a></sup></p>
+        <div class="callout callout--verify">
+          <strong class="callout__title">Attribution note</strong>
+          <p>Because Limbus Company&rsquo;s true goals are explicitly described in-game as unclear and divided between departments, this page reports what characters say rather than asserting what the company wants.</p>
+        </div>
+
+        <div class="references" id="references">
+          <h2>Sources and references</h2>
+          <p class="ref-intro">Faction pages are dense with proper nouns, so each table below is traceable to the community article that transcribes it. The Head&rsquo;s laws and the Association list are reproduced from those articles rather than inferred.</p>
+          <ol class="ref-list">
+            <li id="ref-1"><a href="https://en.wikipedia.org/wiki/Limbus_Company" target="_blank" rel="noopener noreferrer">Wikipedia &mdash; Limbus Company</a> (the Head, Wings, Fixers, grades, Associations) <span class="ref-kind">&mdash; Encyclopedia (secondary)</span></li>
+            <li id="ref-2"><a href="https://projectmoon.fandom.com/wiki/The_Head" target="_blank" rel="noopener noreferrer">ProjectMoon Wiki &mdash; The Head</a> (A Corp, Arbiters, the Claw, the Eye, taboos) <span class="ref-kind">&mdash; Community wiki (secondary)</span></li>
+            <li id="ref-3"><a href="https://projectmoon.fandom.com/wiki/Wings" target="_blank" rel="noopener noreferrer">ProjectMoon Wiki &mdash; Wings</a> <span class="ref-kind">&mdash; Community wiki (secondary)</span></li>
+            <li id="ref-4"><a href="https://projectmoon.fandom.com/wiki/Fixers" target="_blank" rel="noopener noreferrer">ProjectMoon Wiki &mdash; Fixers</a> (work, licensing, Offices) <span class="ref-kind">&mdash; Community wiki (secondary)</span></li>
+            <li id="ref-5"><a href="https://projectmoon.fandom.com/wiki/Associations" target="_blank" rel="noopener noreferrer">ProjectMoon Wiki &mdash; Associations</a> (numbered list and specialities) <span class="ref-kind">&mdash; Community wiki (secondary)</span></li>
+            <li id="ref-6"><a href="https://projectmoon.fandom.com/wiki/Five_Fingers" target="_blank" rel="noopener noreferrer">ProjectMoon Wiki &mdash; Five Fingers</a> <span class="ref-kind">&mdash; Community wiki (secondary)</span></li>
+            <li id="ref-7"><a href="https://limbuscompany.fandom.com/wiki/Limbus_Company" target="_blank" rel="noopener noreferrer">Limbus Company Wiki &mdash; Limbus Company</a> (departments, objectives) <span class="ref-kind">&mdash; Community wiki (secondary)</span></li>
+          </ol>
+        </div>
+
+        <section class="related" aria-labelledby="related-heading">
+          <h2 id="related-heading" data-no-toc>Related articles</h2>
+          <div class="related__grid">
+            <a class="related-card" href="lore.html#city"><span class="related-card__mark" aria-hidden="true">C</span><span class="related-card__body"><span class="related-card__title">The City</span><span class="related-card__cat">Lore</span></span></a>
+            <a class="related-card" href="character.html?id=vergilius"><span class="related-card__mark" aria-hidden="true">V</span><span class="related-card__body"><span class="related-card__title">Vergilius</span><span class="related-card__cat">Character</span></span></a>
+            <a class="related-card" href="character.html?id=roland"><span class="related-card__mark" aria-hidden="true">R</span><span class="related-card__body"><span class="related-card__title">Roland</span><span class="related-card__cat">Character</span></span></a>
+            <a class="related-card" href="lore.html#boughs"><span class="related-card__mark" aria-hidden="true">G</span><span class="related-card__body"><span class="related-card__title">Golden Boughs</span><span class="related-card__cat">Lore</span></span></a>
+          </div>
+        </section>
+
+        <nav class="page-nav" aria-label="Article navigation">
+          <a href="abnormalities.html"><span>Previous</span><b>Abnormalities</b></a>
+          <a class="is-next" href="games.html"><span>Next</span><b>Games overview</b></a>
+        </nav>
+      </div>
+
+    </main>
+
+  </div>
+
+  <footer class="site-footer">
+    <div class="shell">
+      <div class="site-footer__top">
+        <div class="footer-brand">
+          <img src="../assets/icons/logo.svg" alt="" width="64" height="64" loading="lazy" decoding="async">
+          <div class="footer-brand__text">
+            <span class="brand__name">Project Moon <em>Archive</em></span>
+            <p>An unofficial, community-maintained encyclopedia covering <em>Lobotomy Corporation</em>, <em>Library of Ruina</em> and <em>Limbus Company</em>.</p>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h3>The series</h3>
+          <ul>
+            <li><a href="../pages/games.html#lobotomy">Lobotomy Corporation</a></li>
+            <li><a href="../pages/games.html#ruina">Library of Ruina</a></li>
+            <li><a href="../pages/games.html#limbus">Limbus Company</a></li>
+            <li><a href="../pages/games.html#spin-offs">Spin-offs &amp; web fiction</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Reference</h3>
+          <ul>
+            <li><a href="../pages/characters.html">Character index</a></li>
+            <li><a href="../pages/mechanics.html">Game mechanics</a></li>
+            <li><a href="../pages/abnormalities.html">Abnormalities</a></li>
+            <li><a href="../pages/organizations.html">Organizations</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>About this wiki</h3>
+          <ul>
+            <li><a href="../pages/lore.html">Story &amp; lore</a></li>
+            <li><a href="../pages/lore.html#chronology">Chronology</a></li>
+            <li><a href="../pages/search.html">Search all articles</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="site-footer__bottom">
+        <p>&copy; <span data-year>2025</span> Project Moon Archive. An unofficial fan project. <em>Lobotomy Corporation</em>, <em>Library of Ruina</em>, <em>Limbus Company</em> and all related names are the property of Project Moon. Illustrations are official game art, downloaded from the community wiki mirrors credited on each article.</p>
+        <div class="site-footer__meta">
+          <a href="../pages/lore.html#chronology">Chronology</a>
+          <a href="../pages/search.html">Search</a>
+          <a href="#main-content">Top</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <button class="to-top" type="button" aria-label="Back to top">
+    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+
+  <script src="../js/articles.js"></script>
+  <script src="../js/search.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

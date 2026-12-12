@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Project Moon Archive — Lobotomy Corporation, Library of Ruina &amp; Limbus Company</title>
+  <meta name="description" content="An unofficial encyclopedia of Project Moon's City: characters, mechanics, lore, abnormalities and factions from Lobotomy Corporation, Library of Ruina and Limbus Company.">
+  <meta name="theme-color" content="#0a0a0f">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="utility-bar">
+      <div class="shell utility-bar__inner">
+        <p><span class="dot" aria-hidden="true"></span> A community encyclopedia for Project Moon&rsquo;s City</p>
+        <div class="utility-bar__links">
+          <a href="pages/lore.html#chronology">Reading order</a>
+          <a href="pages/search.html">Search</a>
+          <a href="pages/games.html">3 games indexed</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="header-main">
+      <div class="shell header-main__inner">
+        <a class="brand" href="index.html" aria-label="Project Moon Archive — home">
+          <img class="brand__sigil" src="assets/icons/logo.svg" alt="" width="64" height="64" decoding="async">
+          <span class="brand__text">
+            <span class="brand__name">Project Moon <em>Archive</em></span>
+            <span class="brand__tag">The City &middot; Encyclopedia</span>
+          </span>
+        </a>
+
+        <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+          <ul>
+            <li><a href="index.html" aria-current="page">Home</a></li>
+            <li><a href="pages/characters.html">Characters</a></li>
+            <li><a href="pages/mechanics.html">Mechanics</a></li>
+            <li><a href="pages/lore.html">Lore</a></li>
+            <li><a href="pages/abnormalities.html">Abnormalities</a></li>
+            <li><a href="pages/organizations.html">Organizations</a></li>
+            <li><a href="pages/games.html">Games</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-tools">
+          <form class="search" role="search" data-search-href="pages/search.html" data-characters-href="pages/characters.html" onsubmit="return false;">
+            <label class="sr-only" for="global-search">Search the archive</label>
+            <div class="search__field">
+              <svg class="search__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4.4-4.4"/></svg>
+              <input id="global-search" type="search" name="q" placeholder="Search the City&hellip;"
+                     autocomplete="off" spellcheck="false"
+                     aria-autocomplete="list" aria-expanded="false" aria-controls="search-panel">
+              <kbd class="search__kbd" aria-hidden="true">/</kbd>
+            </div>
+            <div class="search__panel" id="search-panel" role="listbox" aria-label="Search results"></div>
+          </form>
+
+          <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation">
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="shell page-band">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero__inner">
+          <div class="hero__copy">
+            <p class="eyebrow">An unofficial encyclopedia of the City</p>
+            <h1 class="hero__title" id="hero-title">Every District,<br> every Sinner,<br> <em>every book.</em></h1>
+            <p class="hero__lead">A reference archive for Project Moon&rsquo;s three games &mdash; <em>Lobotomy Corporation</em>, <em>Library of Ruina</em> and <em>Limbus Company</em>. Characters, mechanics, factions and lore, each article sourced and each unverified claim marked as such.</p>
+            <div class="hero__actions">
+              <a class="btn" href="pages/characters.html">
+                Browse characters
+                <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </a>
+              <a class="btn btn--ghost" href="pages/games.html">Start with the games</a>
+            </div>
+          </div>
+          <div class="hero__side">
+            <figure class="hero__art">
+              <img src="assets/images/official/steam-limbus-hero.jpg" alt="Key art from Limbus Company" width="1400" height="450" loading="eager" decoding="async">
+              <figcaption>Limbus Company &middot; official key art</figcaption>
+            </figure>
+            <div class="hero__stats" aria-label="Archive at a glance">
+              <div class="hero__stat"><b>3</b><span>Games indexed</span></div>
+<div class="hero__stat"><b>26</b><span>Districts of the City</span></div>
+<div class="hero__stat"><b>13</b><span>Sinners on the bus</span></div>
+<div class="hero__stat"><b>10</b><span>Sephirot of Facility X-394</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+  </div>
+  <div class="shell wiki-layout">
+    <aside class="sidebar" aria-label="Site navigation">
+      <div class="sidebar__head">
+        <h2 class="sidebar__title">Archive index</h2>
+        <button class="sidebar__collapse" type="button" aria-expanded="true"
+                aria-controls="sidebar-body" title="Hide the navigation sidebar">
+          <span class="sidebar__collapse-label">Hide</span>
+          <svg class="sidebar__collapse-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+               stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M15 6l-6 6 6 6"/>
+          </svg>
+        </button>
+        <button class="sidebar__toggle" type="button" aria-expanded="false" aria-controls="sidebar-body">
+          Browse <span class="chev" aria-hidden="true"></span>
+        </button>
+      </div>
+      <div class="sidebar__body" id="sidebar-body">
+        <div class="side-group">
+          <button class="side-group__label" type="button" aria-expanded="true" aria-controls="side-explore">
+            Explore
+            <span class="side-group__chevron" aria-hidden="true"></span>
+          </button>
+          <div class="side-group__panel" id="side-explore">
+            <div>
+              <ul>
+              <li><a class="side-link is-active" href="index.html">Home</a></li>
+              <li><a class="side-link" href="pages/games.html">Games overview</a></li>
+              <li><a class="side-link" href="pages/search.html">Search the archive</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="side-group">
+          <button class="side-group__label" type="button" aria-expanded="true" aria-controls="side-characters">
+            Characters
+            <span class="side-group__chevron" aria-hidden="true"></span>
+          </button>
+          <div class="side-group__panel" id="side-characters">
+            <div>
+              <ul>
+              <li><a class="side-link" href="pages/characters.html">Character index</a></li>
+              <li><a class="side-link" href="pages/characters.html#sinners">The Sinners</a></li>
+              <li><a class="side-link" href="pages/characters.html#sephirot">The Sephirah</a></li>
+              <li><a class="side-link" href="pages/characters.html#patrons">Patron Librarians</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="side-group">
+          <button class="side-group__label" type="button" aria-expanded="false" aria-controls="side-game-mechanics">
+            Game mechanics
+            <span class="side-group__chevron" aria-hidden="true"></span>
+          </button>
+          <div class="side-group__panel" id="side-game-mechanics" hidden>
+            <div>
+              <ul>
+              <li><a class="side-link" href="pages/mechanics.html">Mechanics overview</a></li>
+              <li><a class="side-link" href="pages/mechanics.html#enkephalin">Enkephalin &amp; PE-Boxes</a></li>
+              <li><a class="side-link" href="pages/mechanics.html#work">Work types</a></li>
+              <li><a class="side-link" href="pages/mechanics.html#risk">Risk levels</a></li>
+              <li><a class="side-link" href="pages/mechanics.html#ordeals">Ordeals</a></li>
+              <li><a class="side-link" href="pages/mechanics.html#receptions">Receptions &amp; combat pages</a></li>
+              <li><a class="side-link" href="pages/mechanics.html#clashes">Clashes &amp; coins</a></li>
+              <li><a class="side-link" href="pages/mechanics.html#ego">E.G.O</a></li>
+              <li><a class="side-link" href="pages/mechanics.html#identities">Identities &amp; extraction</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="side-group">
+          <button class="side-group__label" type="button" aria-expanded="false" aria-controls="side-story-and-lore">
+            Story &amp; lore
+            <span class="side-group__chevron" aria-hidden="true"></span>
+          </button>
+          <div class="side-group__panel" id="side-story-and-lore" hidden>
+            <div>
+              <ul>
+              <li><a class="side-link" href="pages/lore.html">Lore overview</a></li>
+              <li><a class="side-link" href="pages/lore.html#city">The City</a></li>
+              <li><a class="side-link" href="pages/lore.html#seed">The Seed of Light</a></li>
+              <li><a class="side-link" href="pages/lore.html#distortion">The Distortion phenomenon</a></li>
+              <li><a class="side-link" href="pages/lore.html#boughs">Golden Boughs</a></li>
+              <li><a class="side-link" href="pages/lore.html#chronology">Chronology</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="side-group">
+          <button class="side-group__label" type="button" aria-expanded="false" aria-controls="side-abnormalities-and-enemies">
+            Abnormalities &amp; enemies
+            <span class="side-group__chevron" aria-hidden="true"></span>
+          </button>
+          <div class="side-group__panel" id="side-abnormalities-and-enemies" hidden>
+            <div>
+              <ul>
+              <li><a class="side-link" href="pages/abnormalities.html">Bestiary overview</a></li>
+              <li><a class="side-link" href="pages/abnormalities.html#classification">Classification</a></li>
+              <li><a class="side-link" href="pages/abnormalities.html#entries">Notable Abnormalities</a></li>
+              <li><a class="side-link" href="pages/abnormalities.html#ordeal-classes">Ordeal classes</a></li>
+              <li><a class="side-link" href="pages/abnormalities.html#distortions">Distortions</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="side-group">
+          <button class="side-group__label" type="button" aria-expanded="false" aria-controls="side-organizations-and-factions">
+            Organizations &amp; factions
+            <span class="side-group__chevron" aria-hidden="true"></span>
+          </button>
+          <div class="side-group__panel" id="side-organizations-and-factions" hidden>
+            <div>
+              <ul>
+              <li><a class="side-link" href="pages/organizations.html">Factions overview</a></li>
+              <li><a class="side-link" href="pages/organizations.html#head">The Head</a></li>
+              <li><a class="side-link" href="pages/organizations.html#wings">The Wings</a></li>
+              <li><a class="side-link" href="pages/organizations.html#fixers">Fixers</a></li>
+              <li><a class="side-link" href="pages/organizations.html#associations">Associations</a></li>
+              <li><a class="side-link" href="pages/organizations.html#fingers">The Five Fingers</a></li>
+              <li><a class="side-link" href="pages/organizations.html#limbus">Limbus Company</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="sidebar__card">
+          <h3>Accuracy notice</h3>
+          <p>Factual claims on this wiki cite the official game listings, the games themselves, or a labelled community wiki. Unverified details are marked or omitted.</p>
+          <a class="link-arrow" href="pages/search.html">Search the archive &rarr;</a>
+        </div>
+      </div>
+    </aside>
+
+    <button class="sidebar-reveal" type="button" aria-controls="sidebar-body"
+            title="Show the navigation sidebar" hidden>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+           stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M9 6l6 6-6 6"/>
+      </svg>
+      <span class="sidebar-reveal__label">Index</span>
+    </button>
+
+    <main class="wiki-main" id="main-content">
+      <section class="section" aria-labelledby="games-heading" style="margin-top:0">
+        <div class="section__head">
+          <div class="section__titles">
+            <p class="eyebrow eyebrow--muted">Featured games</p>
+            <h2 class="section__title" id="games-heading">Three games, one City</h2>
+            <p class="section__note">All three are made by Project Moon and share a setting. They are not interchangeable: each one has its own genre, its own cast and its own place in the timeline.</p>
+          </div>
+          <a class="section__link" href="pages/games.html">All games</a>
+        </div>
+        <div class="game-grid">
+          <a class="game-card reveal" href="pages/games.html#lobotomy">
+            <span class="game-card__media">
+              <span class="game-card__year">2018</span>
+              <img src="assets/images/official/steam-lobotomy-capsule.jpg" alt="Cover art for Lobotomy Corporation" width="616" height="353" loading="lazy" decoding="async">
+            </span>
+            <span class="game-card__body">
+              <h3>Lobotomy Corporation</h3>
+              <span class="game-card__genre">Management simulation &middot; Horror roguelike</span>
+              <p>Run Facility X-394 for Lobotomy Corporation: contain Abnormalities, harvest Enkephalin, and keep your Agents alive through the daily quota and the Ordeals that interrupt it.</p>
+              <span class="game-card__foot"><span>Windows &middot; 9 Apr 2018</span><span class="arrow" aria-hidden="true">&rarr;</span></span>
+            </span>
+          </a>
+<a class="game-card reveal" href="pages/games.html#ruina">
+            <span class="game-card__media">
+              <span class="game-card__year">2021</span>
+              <img src="assets/images/official/steam-ruina-capsule.jpg" alt="Cover art for Library of Ruina" width="616" height="353" loading="lazy" decoding="async">
+            </span>
+            <span class="game-card__body">
+              <h3>Library of Ruina</h3>
+              <span class="game-card__genre">Deck-building RPG &middot; Visual novel</span>
+              <p>Angela's Library opens its doors. Build decks from Key and Combat pages, win receptions against the City's Fixers, and read the books your guests become.</p>
+              <span class="game-card__foot"><span>Windows, Xbox One &middot; 10 Aug 2021</span><span class="arrow" aria-hidden="true">&rarr;</span></span>
+            </span>
+          </a>
+<a class="game-card reveal" href="pages/games.html#limbus">
+            <span class="game-card__media">
+              <span class="game-card__year">2023</span>
+              <img src="assets/images/official/steam-limbus-capsule.jpg" alt="Cover art for Limbus Company" width="616" height="353" loading="lazy" decoding="async">
+            </span>
+            <span class="game-card__body">
+              <h3>Limbus Company</h3>
+              <span class="game-card__genre">Gacha RPG &middot; Turn-based</span>
+              <p>Thirteen Sinners, one bus, and a hunt for Golden Boughs across twenty-six Districts. Dante manages a crew that would rather not be managed.</p>
+              <span class="game-card__foot"><span>Windows, iOS, Android &middot; 26 Feb 2023</span><span class="arrow" aria-hidden="true">&rarr;</span></span>
+            </span>
+          </a>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="cats-heading">
+        <div class="section__head">
+          <div class="section__titles">
+            <p class="eyebrow eyebrow--muted">Quick navigation</p>
+            <h2 class="section__title" id="cats-heading">Browse by category</h2>
+          </div>
+          <a class="section__link" href="pages/search.html">Search everything</a>
+        </div>
+        <div class="cat-grid">
+          <a class="cat-card reveal" href="pages/characters.html">
+            <span class="cat-card__glyph" aria-hidden="true">C</span>
+            <h3>Characters</h3>
+            <p>Pages that catalog the Sinners, the Sephirah and the Patron Librarians.</p>
+            <span class="cat-card__count">Browse &rarr;</span>
+          </a>
+<a class="cat-card reveal" href="pages/mechanics.html">
+            <span class="cat-card__glyph" aria-hidden="true">M</span>
+            <h3>Game mechanics</h3>
+            <p>Systems explained with tables: work types, risk levels, clashes, E.G.O.</p>
+            <span class="cat-card__count">Browse &rarr;</span>
+          </a>
+<a class="cat-card reveal" href="pages/lore.html">
+            <span class="cat-card__glyph" aria-hidden="true">L</span>
+            <h3>Story &amp; lore</h3>
+            <p>The City, the Wings, the Light, and the order the stories happen in.</p>
+            <span class="cat-card__count">Browse &rarr;</span>
+          </a>
+<a class="cat-card reveal" href="pages/abnormalities.html">
+            <span class="cat-card__glyph" aria-hidden="true">A</span>
+            <h3>Abnormalities</h3>
+            <p>How Abnormalities are coded, contained, and fought &mdash; plus Ordeals.</p>
+            <span class="cat-card__count">Browse &rarr;</span>
+          </a>
+<a class="cat-card reveal" href="pages/organizations.html">
+            <span class="cat-card__glyph" aria-hidden="true">O</span>
+            <h3>Organizations</h3>
+            <p>The Head, the Wings, Fixers, Associations and the Five Fingers.</p>
+            <span class="cat-card__count">Browse &rarr;</span>
+          </a>
+<a class="cat-card reveal" href="pages/games.html">
+            <span class="cat-card__glyph" aria-hidden="true">G</span>
+            <h3>Games overview</h3>
+            <p>Release order, platforms and how the three games connect.</p>
+            <span class="cat-card__count">Browse &rarr;</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="reading-heading">
+        <div class="section__head">
+          <div class="section__titles">
+            <p class="eyebrow eyebrow--muted">Where to start</p>
+            <h2 class="section__title" id="reading-heading">Reading the series in order</h2>
+            <p class="section__note">The release order is also the recommended reading order for the games; the web fiction fills the gaps between them.</p>
+          </div>
+          <a class="section__link" href="pages/lore.html#chronology">Full chronology</a>
+        </div>
+        <ol class="timeline">
+          <li>
+            <span class="timeline__when">2018 &middot; first</span>
+            <span class="timeline__what">Lobotomy Corporation</span>
+            <p class="timeline__desc">Facility X-394, the Abnormalities, the Sephirot and the Seed of Light. Everything later assumes you have seen how this ends.</p>
+          </li>
+          <li>
+            <span class="timeline__when">2020&ndash;2021 &middot; between</span>
+            <span class="timeline__what">WonderLab and The Distortion Detective</span>
+            <p class="timeline__desc">A comic set in a Lobotomy Corporation branch, and a web novel about investigating Distortions in District 14. Both sit inside or immediately after the first game&rsquo;s timeframe.</p>
+          </li>
+          <li>
+            <span class="timeline__when">2021 &middot; second</span>
+            <span class="timeline__what">Library of Ruina</span>
+            <p class="timeline__desc">The direct sequel. Angela builds the Library out of the Seed of Light, and the City learns what a Distortion is.</p>
+          </li>
+          <li>
+            <span class="timeline__when">2022 &middot; interquel</span>
+            <span class="timeline__what">Leviathan</span>
+            <p class="timeline__desc">The web novel that connects <em>Library of Ruina</em>&rsquo;s true ending to the beginning of <em>Limbus Company</em>, and introduces Vergilius and Charon.</p>
+          </li>
+          <li>
+            <span class="timeline__when">2023&ndash; &middot; current</span>
+            <span class="timeline__what">Limbus Company</span>
+            <p class="timeline__desc">The third game, released in episodes called Cantos. It is still being updated, so its story is ongoing.</p>
+          </li>
+        </ol>
+      </section>
+
+      <section class="section" aria-labelledby="popular-heading">
+        <div class="section__head">
+          <div class="section__titles">
+            <p class="eyebrow eyebrow--muted">Popular articles</p>
+            <h2 class="section__title" id="popular-heading">Most consulted entries</h2>
+          </div>
+          <a class="section__link" href="pages/search.html">Browse index</a>
+        </div>
+        <div class="split">
+          <div>
+            <ol class="rank-list">
+              <li class="rank-item">
+            <a class="rank-link" href="pages/character.html?id=dante">
+              <span class="rank-body">
+                <span class="rank-title">Dante</span>
+                <span class="rank-meta">Sinner #10 &middot; Limbus Company</span>
+              </span>
+              <span class="rank-tag chip chip--muted">Character</span>
+            </a>
+          </li>
+<li class="rank-item">
+            <a class="rank-link" href="pages/games.html#ruina">
+              <span class="rank-body">
+                <span class="rank-title">Library of Ruina</span>
+                <span class="rank-meta">2021 &middot; Receptions and deck-building</span>
+              </span>
+              <span class="rank-tag chip chip--muted">Game</span>
+            </a>
+          </li>
+<li class="rank-item">
+            <a class="rank-link" href="pages/mechanics.html#ego">
+              <span class="rank-body">
+                <span class="rank-title">E.G.O</span>
+                <span class="rank-meta">Extermination of Geometrical Organ</span>
+              </span>
+              <span class="rank-tag chip chip--muted">Mechanic</span>
+            </a>
+          </li>
+<li class="rank-item">
+            <a class="rank-link" href="pages/organizations.html#fixers">
+              <span class="rank-body">
+                <span class="rank-title">Fixers</span>
+                <span class="rank-meta">Grade 9 to Grade 1, and the Colors above them</span>
+              </span>
+              <span class="rank-tag chip chip--muted">Faction</span>
+            </a>
+          </li>
+<li class="rank-item">
+            <a class="rank-link" href="pages/lore.html#city">
+              <span class="rank-body">
+                <span class="rank-title">The City</span>
+                <span class="rank-meta">Twenty-six Districts, Nests and Backstreets</span>
+              </span>
+              <span class="rank-tag chip chip--muted">Lore</span>
+            </a>
+          </li>
+<li class="rank-item">
+            <a class="rank-link" href="pages/character.html?id=angela">
+              <span class="rank-body">
+                <span class="rank-title">Angela</span>
+                <span class="rank-meta">Director of the Library</span>
+              </span>
+              <span class="rank-tag chip chip--muted">Character</span>
+            </a>
+          </li>
+            </ol>
+          </div>
+          <div>
+            <p class="eyebrow eyebrow--muted">Recently updated</p>
+            <ul class="upd-list">
+              <li class="upd-item">
+            <a class="upd-link" href="pages/abnormalities.html#classification">
+              <span class="upd-dot" aria-hidden="true"></span>
+              <span class="upd-body">
+                <span class="upd-title">Abnormality classification</span>
+                <span class="upd-sub">Abnormalities &middot; code letters F, T, O and M explained</span>
+              </span>
+              <time class="upd-date">4 Dec 2026</time>
+            </a>
+          </li>
+<li class="upd-item">
+            <a class="upd-link" href="pages/mechanics.html#clashes">
+              <span class="upd-dot" aria-hidden="true"></span>
+              <span class="upd-body">
+                <span class="upd-title">Clashes &amp; coins</span>
+                <span class="upd-sub">Mechanics &middot; how a Limbus Company clash resolves</span>
+              </span>
+              <time class="upd-date">3 Dec 2026</time>
+            </a>
+          </li>
+<li class="upd-item">
+            <a class="upd-link" href="pages/lore.html#boughs">
+              <span class="upd-dot" aria-hidden="true"></span>
+              <span class="upd-body">
+                <span class="upd-title">The Golden Boughs</span>
+                <span class="upd-sub">Lore &middot; what the LCB is actually collecting</span>
+              </span>
+              <time class="upd-date">2 Dec 2026</time>
+            </a>
+          </li>
+<li class="upd-item">
+            <a class="upd-link" href="pages/organizations.html#associations">
+              <span class="upd-dot" aria-hidden="true"></span>
+              <span class="upd-body">
+                <span class="upd-title">Associations</span>
+                <span class="upd-sub">Organizations &middot; the twelve numbered Fixer bodies</span>
+              </span>
+              <time class="upd-date">29 Nov 2026</time>
+            </a>
+          </li>
+<li class="upd-item">
+            <a class="upd-link" href="pages/character.html?id=roland">
+              <span class="upd-dot" aria-hidden="true"></span>
+              <span class="upd-body">
+                <span class="upd-title">Roland</span>
+                <span class="upd-sub">Characters &middot; the Black Silence and the Floor of General Works</span>
+              </span>
+              <time class="upd-date">27 Nov 2026</time>
+            </a>
+          </li>
+<li class="upd-item">
+            <a class="upd-link" href="pages/mechanics.html#ordeals">
+              <span class="upd-dot" aria-hidden="true"></span>
+              <span class="upd-body">
+                <span class="upd-title">Ordeals</span>
+                <span class="upd-sub">Mechanics &middot; dawn, noon, dusk and midnight waves</span>
+              </span>
+              <time class="upd-date">24 Nov 2026</time>
+            </a>
+          </li>
+            </ul>
+            <div class="callout callout--note" style="margin-top:1.1rem">
+              <strong class="callout__title">Editorial policy</strong>
+              <p>Articles are written from the games and the official store pages first. Community wikis are secondary sources and are always labelled as such in the Sources section.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="chars-heading">
+        <div class="section__head">
+          <div class="section__titles">
+            <p class="eyebrow eyebrow--muted">Featured characters</p>
+            <h2 class="section__title" id="chars-heading">Faces of the City</h2>
+          </div>
+          <a class="section__link" href="pages/characters.html">All characters</a>
+        </div>
+        <div class="char-strip">
+          <a class="char-card reveal" href="pages/character.html?id=dante">
+            <span class="char-card__media">
+              <span class="char-card__num">#10</span>
+              <img src="assets/images/official/sprites/dante.png" alt="Story sprite of Dante" loading="lazy" decoding="async">
+            </span>
+            <span class="char-card__body">
+              <span class="char-card__name">Dante</span>
+              <span class="char-card__role">Manager, LCB</span>
+            </span>
+          </a>
+<a class="char-card reveal" href="pages/character.html?id=yi-sang">
+            <span class="char-card__media">
+              <span class="char-card__num">#01</span>
+              <img src="assets/images/official/sprites/yi-sang.png" alt="Story sprite of Yi Sang" loading="lazy" decoding="async">
+            </span>
+            <span class="char-card__body">
+              <span class="char-card__name">Yi Sang</span>
+              <span class="char-card__role">Sinner #1</span>
+            </span>
+          </a>
+<a class="char-card reveal" href="pages/character.html?id=faust">
+            <span class="char-card__media">
+              <span class="char-card__num">#02</span>
+              <img src="assets/images/official/sprites/faust.png" alt="Story sprite of Faust" loading="lazy" decoding="async">
+            </span>
+            <span class="char-card__body">
+              <span class="char-card__name">Faust</span>
+              <span class="char-card__role">Sinner #2</span>
+            </span>
+          </a>
+<a class="char-card reveal" href="pages/character.html?id=roland">
+            <span class="char-card__media">
+              <span class="char-card__num">#R</span>
+              <img src="assets/images/official/sprites/roland.png" alt="Story sprite of Roland" loading="lazy" decoding="async">
+            </span>
+            <span class="char-card__body">
+              <span class="char-card__name">Roland</span>
+              <span class="char-card__role">The Black Silence</span>
+            </span>
+          </a>
+<a class="char-card reveal" href="pages/character.html?id=angela">
+            <span class="char-card__media">
+              <span class="char-card__num">#AI</span>
+              <img src="assets/images/official/sprites/angela.png" alt="Story sprite of Angela" loading="lazy" decoding="async">
+            </span>
+            <span class="char-card__body">
+              <span class="char-card__name">Angela</span>
+              <span class="char-card__role">Director, the Library</span>
+            </span>
+          </a>
+        </div>
+      </section>
+
+      <div class="quote-band reveal">
+        <blockquote>
+          &ldquo;Every Abnormality may not have a reason to exist, but they all have a will to persist.&rdquo;
+        </blockquote>
+        <cite>Flavour text attributed to the Singing Machine, <em>Lobotomy Corporation</em></cite>
+      </div>
+
+    </main>
+
+      <aside class="wiki-rail" aria-label="Article sidebar">
+        <div class="rail-stack">
+          <div class="rail-card">
+            <h2 class="rail-card__title">Start here</h2>
+            <ul class="rail-list">
+              <li><a href="pages/games.html"><span class="rail-num">01</span> Games overview &amp; release order</a></li>
+              <li><a href="pages/lore.html#city"><span class="rail-num">02</span> What the City actually is</a></li>
+              <li><a href="pages/characters.html"><span class="rail-num">03</span> Character index</a></li>
+              <li><a href="pages/mechanics.html#ego"><span class="rail-num">04</span> E.G.O explained</a></li>
+            </ul>
+          </div>
+
+          <div class="rail-card">
+            <h2 class="rail-card__title">Featured article</h2>
+            <a class="related-card" href="pages/mechanics.html#clashes" style="margin-bottom:0.7rem">
+              <span class="related-card__mark" aria-hidden="true">C</span>
+              <span class="related-card__body">
+                <span class="related-card__title">Clashes &amp; coins</span>
+                <span class="related-card__cat">Mechanic</span>
+              </span>
+            </a>
+            <p style="font-size:0.82rem;line-height:1.62;color:#9b968f;margin:0">Limbus Company resolves fights by flipping coins on both sides of a clash. Base power, coin power and sanity decide who keeps their coins.</p>
+            <a class="link-arrow" href="pages/mechanics.html#clashes" style="display:inline-block;margin-top:0.6rem;font-size:0.78rem">Read the article &rarr;</a>
+          </div>
+
+          <div class="rail-card">
+            <h2 class="rail-card__title">Note on sources</h2>
+            <p style="font-size:0.81rem;line-height:1.62;color:#9b968f;margin:0 0 0.6rem">This is a private fan project. Game names and characters belong to Project Moon; artwork is downloaded from the credited community wiki mirrors.</p>
+            <ul class="rail-list">
+              <li><a href="pages/search.html">Search the archive</a></li>
+              <li><a href="pages/lore.html#chronology">Chronology</a></li>
+            </ul>
+          </div>
+        </div>
+      </aside>
+  </div>
+
+  <footer class="site-footer">
+    <div class="shell">
+      <div class="site-footer__top">
+        <div class="footer-brand">
+          <img src="assets/icons/logo.svg" alt="" width="64" height="64" loading="lazy" decoding="async">
+          <div class="footer-brand__text">
+            <span class="brand__name">Project Moon <em>Archive</em></span>
+            <p>An unofficial, community-maintained encyclopedia covering <em>Lobotomy Corporation</em>, <em>Library of Ruina</em> and <em>Limbus Company</em>.</p>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h3>The series</h3>
+          <ul>
+            <li><a href="pages/games.html#lobotomy">Lobotomy Corporation</a></li>
+            <li><a href="pages/games.html#ruina">Library of Ruina</a></li>
+            <li><a href="pages/games.html#limbus">Limbus Company</a></li>
+            <li><a href="pages/games.html#spin-offs">Spin-offs &amp; web fiction</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Reference</h3>
+          <ul>
+            <li><a href="pages/characters.html">Character index</a></li>
+            <li><a href="pages/mechanics.html">Game mechanics</a></li>
+            <li><a href="pages/abnormalities.html">Abnormalities</a></li>
+            <li><a href="pages/organizations.html">Organizations</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>About this wiki</h3>
+          <ul>
+            <li><a href="pages/lore.html">Story &amp; lore</a></li>
+            <li><a href="pages/lore.html#chronology">Chronology</a></li>
+            <li><a href="pages/search.html">Search all articles</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="site-footer__bottom">
+        <p>&copy; <span data-year>2025</span> Project Moon Archive. An unofficial fan project. <em>Lobotomy Corporation</em>, <em>Library of Ruina</em>, <em>Limbus Company</em> and all related names are the property of Project Moon. Illustrations are official game art, downloaded from the community wiki mirrors credited on each article.</p>
+        <div class="site-footer__meta">
+          <a href="pages/lore.html#chronology">Chronology</a>
+          <a href="pages/search.html">Search</a>
+          <a href="#main-content">Top</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <button class="to-top" type="button" aria-label="Back to top">
+    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+
+  <script src="js/articles.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
